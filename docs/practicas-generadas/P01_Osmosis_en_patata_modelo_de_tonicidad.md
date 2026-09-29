@@ -103,13 +103,13 @@ Cuando no se enlaza un PNT operativo local, estos documentos públicos aportan c
 
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
-- **Nombre y apellidos:** [Escribe tu nombre y apellidos]
-- **Fecha real de realización:** [dd/mm/aaaa]
-- **Grupo:** [Indica tu grupo]
-- **Pareja de trabajo, si procede:** [Indica el nombre o «Trabajo individual»]
-- **Rol o tarea principal:** [Describe tu participación]
-- **Modalidad realmente realizada:** [Real autorizada / demostración / simulada / documental; describe]
-- **Código o descripción del material/dataset:** [Completa sin incluir datos personales o clínicos]
+- **Nombre y apellidos:** Miriam García Fernández
+- **Fecha real de realización:** 29/06/2026
+- **Grupo:** 2LCB
+- **Pareja de trabajo, si procede:** Trabajo en grupo (Ariadna, Paula y Miriam)
+- **Rol o tarea principal:** Actúar como técnico y realizar el pesaje 
+- **Modalidad realmente realizada:** Real autorizada
+- **Código o descripción del material/dataset:** Patata del carrefour y sal 
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -117,17 +117,17 @@ Cuando no se enlaza un PNT operativo local, estos documentos públicos aportan c
 
 | Comprobación | Registro |
 |---|---|
-| Autorización o modalidad asignada | [Completa] |
+| Autorización o modalidad asignada | Real autorizada |
 | PNT, fuente o material docente consultado | [Completa; indica versión si consta] |
-| Equipo/material realmente utilizado | [Completa o «No aplica»] |
-| Medidas de seguridad aplicadas | [Completa o «No aplica»] |
-| Condición de los datos (real/simulada/documental) | [Completa] |
+| Equipo/material realmente utilizado | Hemos utilizado: papel de filtro, pinzas, rotulador permanente, regla, frascos, probeta, varilla, cuchillo, balanza, vidiro de reloj, vaso de precipitado, agua destilada y sal |
+| Medidas de seguridad aplicadas | Pues hemos usado los EPI (bata y guantes) y un papel de filtro para no ensucier el medio de trabajo|
+| Condición de los datos (real/simulada/documental) | Real |
 
 ### 8.2 Hipótesis u observación inicial
 
 Indica qué esperas observar o resolver. Si trabajas con datos simulados o documentos, formula la expectativa con la información proporcionada.
 
-[Escribe aquí tu hipótesis u observación inicial.]
+Espero observar a las 24 horas un cambio en la patata según el medio en el cuál la hayamos introducido
 
 ## 9. Observaciones, controles y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
