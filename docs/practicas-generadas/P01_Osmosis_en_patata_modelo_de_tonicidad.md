@@ -135,9 +135,9 @@ Espero observar a las 24 horas un cambio en la patata según el medio en el cuá
 
 | Control o criterio | Evidencia observada o realizada | ¿Adecuado? | Justificación |
 |---|---|---|---|
-| Identificación y procedencia | [Completa] | [Sí / No / Parcial] | [Completa] |
+| Identificación y procedencia | Carrefour | Si | Porque es un supermercado que ofrece buena calidad en sus productos |
 | Material, imagen o datos legibles | [Completa] | [Sí / No / Parcial] | [Completa] |
-| Gestión de residuos generados | [Completa] | [Sí / No / Parcial] | [Completa] |
+| Gestión de residuos generados | [Completa] | Si | Es adecuado porque hemos desechado cada residuo en su contenedor correspondiente |
 
 ### 9.2 Registro de observaciones o cálculos
 
@@ -218,7 +218,7 @@ Puedes añadir hasta tres evidencias más si documentan otros pasos relevantes; 
 
 | Incidencia, error o duda | Posible causa | Medida aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe «No se detectaron incidencias»] | [Completa] | [Completa] | [Sí / No; explica] |
+| No se detectaron incidencias | [Completa] | [Completa] | [Sí / No; explica] |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
