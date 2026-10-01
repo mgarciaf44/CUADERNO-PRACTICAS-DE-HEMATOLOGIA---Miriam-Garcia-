@@ -127,7 +127,9 @@ Cuando no se enlaza un PNT operativo local, estos documentos públicos aportan c
 
 Indica qué esperas observar o resolver. Si trabajas con datos simulados o documentos, formula la expectativa con la información proporcionada.
 
-Espero observar a las 24 horas un cambio en la patata según el medio en el cuál la hayamos introducido
+Lo que ocurrirá o lo que espero observar es que cuando introduzca la patata en un medio hopotónico el agua entrará en la patata y esta aumentará de volumen y en el medio hipertónico el agua saldrá de las células de la patata y provocará una disminución del volumen y peso.
+
+
 
 ## 9. Observaciones, controles y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -218,8 +220,7 @@ Puedes añadir hasta tres evidencias más si documentan otros pasos relevantes; 
 
 | Incidencia, error o duda | Posible causa | Medida aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| No se detectaron incidencias | [Completa] | [Completa] | [Sí / No; explica] |
-
+| No se detectaron incidencias |ninguna | [Completa] | No |
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Interpreta el cambio de masa observado en patata mediante la ósmosis y la tonicidad de los medios hipotónico e hipertónico. Explica qué patrón respaldan los datos, usa los controles y evidencias, y reconoce que el tejido vegetal es solo un modelo conceptual. Separa observación, cálculo, hipótesis e información no disponible; no excedas el alcance didáctico ni formules un diagnóstico individual.
