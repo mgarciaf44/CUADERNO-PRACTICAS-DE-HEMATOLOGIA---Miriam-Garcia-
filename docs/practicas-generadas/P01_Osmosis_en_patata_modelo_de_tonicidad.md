@@ -225,21 +225,20 @@ Puedes añadir hasta tres evidencias más si documentan otros pasos relevantes; 
 
 Interpreta el cambio de masa observado en patata mediante la ósmosis y la tonicidad de los medios hipotónico e hipertónico. Explica qué patrón respaldan los datos, usa los controles y evidencias, y reconoce que el tejido vegetal es solo un modelo conceptual. Separa observación, cálculo, hipótesis e información no disponible; no excedas el alcance didáctico ni formules un diagnóstico individual.
 
-[Escribe aquí tu interpretación técnica.]
+La patata colocada en el medio hipotónico ganó agua debido a la ósmosis, ya que el agua se desplazó hacia el interior de sus células. Por ello, presentó mayor turgencia y firmeza. En cambio, la patata situada en el medio hipertónico perdió agua hacia el exterior, provocando una disminución de su turgencia y una textura más blanda. Estos resultados muestran cómo la diferencia de concentración entre el interior de las células y el medio externo influye en el movimiento del agua. La patata se utiliza como modelo para representar de forma sencilla este proceso osmótico.
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Indica si alcanzaste el objetivo, qué evidencia sostiene la conclusión y qué limitaciones tuvo la modalidad realmente realizada.
 
-[Escribe aquí tu conclusión.]
-
+Si alcanzamos el objetivo y la conclusión es que pudimos observar los efectos de la ósmosis en un tejido vegetal. La patata del medio hipotónico ganó agua y aumentó su firmeza, mientras que la del medio hipertónico perdió agua y se volvió más blanda. Las observaciones realizadas después del experimento nos ayudan a afirmar la hipótesis inicial. Como limitación, sabemos que la patata es un tejido vegetan y no representa de forma exacta lo que ocurriría en las células humanas.
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Responde individualmente y relaciona cada respuesta con datos, observaciones o imágenes de esta ficha.
 
 **1. Procedimiento:** ¿Qué parte del procedimiento te ha resultado más compleja y cómo lo solucionaste o afrontaste?
 
-   [Respuesta del alumnado]
+ Ninguna me ha resultado compleja
 
 **2. Interpretación:** ¿Qué ha ocurrido en la patata tras 24 horas en las diferentes soluciones? ¿Por qué?
 
