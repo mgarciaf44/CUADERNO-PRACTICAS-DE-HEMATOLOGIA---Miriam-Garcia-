@@ -139,7 +139,7 @@ Lo que ocurrirá o lo que espero observar es que cuando introduzca la patata en 
 |---|---|---|---|
 | Identificación y procedencia | Carrefour | Si | Porque es un supermercado que ofrece buena calidad en sus productos |
 | Material, imagen o datos legibles | [Completa] | [Sí / No / Parcial] | [Completa] |
-| Gestión de residuos generados | [Completa] | Si | Es adecuado porque hemos desechado cada residuo en su contenedor correspondiente |
+| Gestión de residuos generados | Realizada | Si | Es adecuado porque hemos desechado cada residuo en su contenedor correspondiente |
 
 ### 9.2 Registro de observaciones o cálculos
 
@@ -153,7 +153,7 @@ Lo que ocurrirá o lo que espero observar es que cuando introduzca la patata en 
 
 Resume el resultado y especifica qué procede de observación real, demostración, imagen, dato simulado o análisis documental.
 
-[Escribe aquí el resultado principal.]
+La patata colocada en el medio hipotónico absorbió agua por ósmosis, aumentando su firmeza y volumen. En cambio, la patata del medio hipertónico perdió agua hacia el exterior, disminuyendo su volumen y presentándose más blanda y arrugada. Estos resultados demuestran que el agua se desplaza a través de la membrana celular desde el medio con menor concentración de solutos hacia el medio con mayor concentración de solutos. El resultado procede de la observación directa de las muestras antes y después del experimento.
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
