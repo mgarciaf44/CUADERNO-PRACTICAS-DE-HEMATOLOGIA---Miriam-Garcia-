@@ -242,15 +242,15 @@ Responde individualmente y relaciona cada respuesta con datos, observaciones o i
 
 **2. Interpretación:** ¿Qué ha ocurrido en la patata tras 24 horas en las diferentes soluciones? ¿Por qué?
 
-   [Respuesta del alumnado]
+  Tras 24 horas, la patata del medio hipotónico ganó agua y se volvió más firme, mientras que la del medio hipertónico perdió agua y se volvió más blanda. Esto ocurrió por el proceso de ósmosis.
 
 **3. Conclusiones:** Relaciona los fenómenos osmóticos con el resultado de tu práctica.
 
-   [Respuesta del alumnado]
+   La práctica demuestra que el agua se mueve a través de las membranas celulares según la concentración del medio. En el medio hipotónico entra agua y en el hipertónico sale.
 
 **4. Aprendizaje y transferencia:** ¿Qué técnica hematológica se basa en el mismo principio? Justifica o explica tu respuesta.
 
-   [Respuesta del alumnado]
+ Una técnica hematológica que se basa en este principio es la hemólisis osmótica, ya que los glóbulos rojos pueden ganar agua en un medio hipotónico hasta romperse.
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
