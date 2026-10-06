@@ -109,13 +109,13 @@ La ficha no dispone del modelo de centrífuga, rotor ni referencia comercial exa
 
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
-- **Nombre y apellidos:** [Escribe tu nombre y apellidos]
-- **Fecha real de realización:** [dd/mm/aaaa]
-- **Grupo:** [Indica tu grupo]
-- **Pareja de trabajo, si procede:** [Indica el nombre o «Trabajo individual»]
-- **Rol o tarea principal:** [Describe tu participación]
-- **Modalidad realmente realizada:** [Real autorizada / demostración / simulada / documental; describe]
-- **Código o descripción del material/dataset:** [Completa sin incluir datos personales o clínicos]
+- **Nombre y apellidos:** Miriam García Fernández
+- **Fecha real de realización:** 06/10/2026
+- **Grupo:** 2LCB
+- **Pareja de trabajo, si procede:** Grupo: Paula Escobar y Miriam García
+- **Rol o tarea principal:** Centrigufar y haces el trasvase
+- **Modalidad realmente realizada:** Real autorizada
+- **Código o descripción del material/dataset:** Código muestra de sangre: E001026048678
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -123,19 +123,19 @@ La ficha no dispone del modelo de centrífuga, rotor ni referencia comercial exa
 
 | Comprobación | Registro |
 |---|---|
-| Autorización de muestra real y código anónimo | [Completa sin datos del donante] |
-| Procedimiento de centrifugación aplicado | [PNT local: código/versión/fecha; o protocolo OMS si no existe PNT] |
-| Evaluación de riesgos y bioseguridad | [Medidas definidas con manual OMS y requisitos del centro; o modalidad alternativa] |
-| Compatibilidad tubo–rotor–centrífuga | [Marca/referencia del tubo, modelo, rotor y adaptador] |
+| Autorización de muestra real y código anónimo | Autorizada y código de la muestra:E001026048678  |
+| Procedimiento de centrifugación aplicado | https://iris.who.int/bitstream/handle/10665/65957/WHO_DIL_LAB_99.1_REV.2.pdf?sequence=1 |
+| Evaluación de riesgos y bioseguridad | [Medidas definidas con manual OMS y requisitos del centro; o modalidad alternativa] 
+| Compatibilidad tubo–rotor–centrífuga | Marca: Nahita Modelo: 2645 |
 | RCF, tiempo, temperatura y freno aplicados | [Transcribe del PNT o del protocolo OMS si no existe; indica fuente] |
-| Protección, contención y gestión de residuos | [Completa o indica alternativa] |
-| Condición de los datos (real/simulada/documental) | [Completa] |
+| Protección, contención y gestión de residuos |Como hemos tenido que usar residuos biológicos debemos llevar a cabo una gestión de residuos especializada, es decir, debemos desechar cada utensilio manchado con resto biológico en su contenedor adecuado |
+| Condición de los datos (real/simulada/documental) | Real |
 
 ### 8.2 Hipótesis u observación inicial
 
 Indica qué esperas observar o resolver. Si trabajas con datos simulados o documentos, formula la expectativa con la información proporcionada.
 
-[Escribe aquí tu hipótesis u observación inicial.]
+Una vez centrifuge la muestra espero observar de forma clara las 3 partes o zonas que encontramos dentro de la sangre: el plasma, la placa leucocitaria y los eritrocitos que será lo que se quede abajo del todo.
 
 ## 9. Observaciones, controles y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -143,20 +143,20 @@ Indica qué esperas observar o resolver. Si trabajas con datos simulados o docum
 
 | Control o criterio | Evidencia observada o realizada | ¿Adecuado? | Justificación |
 |---|---|---|---|
-| Autorización, código anónimo y procedencia docente | [Completa] | [Sí / No / Parcial] | [Completa sin datos identificativos] |
-| Integridad del tubo y compatibilidad con rotor/adaptador | [Completa] | [Sí / No / Parcial] | [Completa] |
-| Parámetros transcritos del PNT o protocolo OMS y equilibrado | [Completa] | [Sí / No / Parcial] | [Completa] |
-| Transferencia, residuos y descontaminación según procedimiento y evaluación | [Completa] | [Sí / No / Parcial] | [Completa] |
+| Autorización, código anónimo y procedencia docente |Procedencia: banco de sangre| Si | [Completa sin datos identificativos] |
+| Integridad del tubo y compatibilidad con rotor/adaptador | Tubo en buen estado y correctamente colocado en el rotor| Si |El tubo era compatible con el equipo |
+| Parámetros transcritos del PNT o protocolo OMS y equilibrado | [Completa] | Si | [Completa] |
+| Transferencia, residuos y descontaminación según procedimiento y evaluación | [Completa] |Si | [Completa] |
 
 ### 9.2 Registro de observaciones o cálculos
 
 | Observación, variable o cálculo | Dato/evidencia | Unidad o criterio | Modalidad/origen | Comentario |
 |---|---|---|---|---|
-| Código anónimo de muestra | [Completa] | [Sin datos del donante] | [Real autorizada] | [Completa] |
-| Tubo, centrífuga, rotor y adaptador | [Completa] | [Marca/modelo] | [Real / alternativa] | [Completa] |
-| RCF, tiempo, temperatura y freno | [Completa] | [× g / min / °C / ajuste] | [PNT local o protocolo OMS] | [Completa] |
-| Aspecto antes y después del giro | [Completa] | [Descripción visual] | [Real / imagen / simulación] | [Completa] |
-| Fases reconocidas y transferencia de plasma | [Completa] | [Posición / volumen si se mide] | [Real / demostración / documental] | [Completa] |
+| Código anónimo de muestra | Evidencia | [Sin datos del donante] | [Real autorizada] | [Completa] |
+| Tubo, centrífuga, rotor y adaptador | Evidencia| [Marca/modelo] | [Real / alternativa] | [Completa] |
+| RCF, tiempo, temperatura y freno | Dato | [× g / min / °C / ajuste] | [PNT local o protocolo OMS] | [Completa] |
+| Aspecto antes y después del giro |Evidencia | [Descripción visual] | [Real / imagen / simulación] | [Completa] |
+| Fases reconocidas y transferencia de plasma |Evidencia| [Posición / volumen si se mide] | [Real / demostración / documental] | [Completa] |
 
 ### 9.3 Resultado principal
 
