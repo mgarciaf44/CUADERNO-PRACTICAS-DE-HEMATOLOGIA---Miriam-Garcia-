@@ -259,14 +259,14 @@ Responde individualmente y relaciona cada respuesta con datos, observaciones o i
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P01` |
-| Fecha | [dd/mm/aaaa] |
+| Fecha | 19/10/26 |
 | UD / RA / CE | `UD3 / RA03 / CE03.c` |
-| Agrupamiento | [Individual / pareja; especifica] |
-| Modalidad y origen de evidencia | [Completa] |
-| Materiales, equipo o fuente usados | [Completa o «No aplica»] |
+| Agrupamiento |Grupal |
+| Modalidad y origen de evidencia | Práctica real autorizada |
+| Materiales, equipo o fuente usados | Hemos utilizado: papel de filtro, pinzas, rotulador permanente, regla, frascos, probeta, varilla, cuchillo, balanza, vidiro de reloj, vaso de precipitado, agua destilada y sal |
 | Controles | [Resume o enlaza al apartado 9.1] |
 | Resultado | [Resume o enlaza al apartado 9.3] |
 | Interpretación | [Resume o enlaza al apartado 12] |
 | Incidencias y acciones | [Resume o enlaza al apartado 11] |
-| Ruta de residuos | [Completa o «No aplica»] |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Ruta de residuos | Hemos desechado cada residuo generado en su contenedor correspondiente |
+| Estado de entrega | Entregado |
