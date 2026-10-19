@@ -138,7 +138,7 @@ Lo que ocurrirá o lo que espero observar es que cuando introduzca la patata en 
 | Control o criterio | Evidencia observada o realizada | ¿Adecuado? | Justificación |
 |---|---|---|---|
 | Identificación y procedencia | Carrefour | Si | Porque es un supermercado que ofrece buena calidad en sus productos |
-| Material, imagen o datos legibles | [Completa] | [Sí / No / Parcial] | [Completa] |
+| Material, imagen o datos legibles | La masa inicial de la patata en el medio hipotónico es de 18,43 g y la final es de 18,78 y en el medio hipertónico es de 20,51g y la final es de 13,88g | Si | Los datos que hemos obtenido de la práctica son los correctos y se cumple el principio de ósmosis |
 | Gestión de residuos generados | Realizada | Si | Es adecuado porque hemos desechado cada residuo en su contenedor correspondiente |
 
 ### 9.2 Registro de observaciones o cálculos
