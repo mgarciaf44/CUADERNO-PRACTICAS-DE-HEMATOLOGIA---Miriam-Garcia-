@@ -267,6 +267,6 @@ Responde individualmente y relaciona cada respuesta con datos, observaciones o i
 | Controles | [Resume o enlaza al apartado 9.1] |
 | Resultado | [Resume o enlaza al apartado 9.3] |
 | Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias y acciones | [Resume o enlaza al apartado 11] |
+| Incidencias y acciones | En esta práctica no se ha presenciado ninguna incidencia |
 | Ruta de residuos | Hemos desechado cada residuo generado en su contenedor correspondiente |
 | Estado de entrega | Entregado |
