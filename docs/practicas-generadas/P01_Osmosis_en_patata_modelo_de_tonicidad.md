@@ -148,7 +148,7 @@ Lo que ocurrirá o lo que espero observar es que cuando introduzca la patata en 
 | Patata en el medio hipotónico | Evidencia | [Completa] |
 | Patata en el medio hipertónico| Evidencia | [Completa] |
 | Comparación de las patatas| Evidencia| [Completa] |
-| Cálculo de porcentajes|    | Dato | |   Para saber el porcentaje de agua que hemos ganado o perdido tras realizar la práctica restamos a la masa final la masa inicial, el resultado le dividimos entre la masa inicial y por último multiplicamos por 100. En el medio de hipotónico aumentó la masa 1,95% y en el medio hipertónico se perdió 32.33% de la masa inicial  |
+| Cálculo de porcentajes    | Dato     | Para saber el porcentaje de agua que hemos ganado o perdido tras realizar la práctica restamos a la masa final la masa inicial, el resultado le dividimos entre la masa inicial y por último multiplicamos por 100. En el medio de hipotónico aumentó la masa 1,95% y en el medio hipertónico se perdió 32.33% de la masa inicial |
 
         
 
