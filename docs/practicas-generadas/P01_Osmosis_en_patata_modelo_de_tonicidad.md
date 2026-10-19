@@ -264,7 +264,7 @@ Responde individualmente y relaciona cada respuesta con datos, observaciones o i
 | Agrupamiento |Grupal |
 | Modalidad y origen de evidencia | Práctica real autorizada |
 | Materiales, equipo o fuente usados | Hemos utilizado: papel de filtro, pinzas, rotulador permanente, regla, frascos, probeta, varilla, cuchillo, balanza, vidiro de reloj, vaso de precipitado, agua destilada y sal |
-| Controles | [Resume o enlaza al apartado 9.1] |
+| Controles | En la comprobación de calidad de la práctica se verificó la procedencia adecuada del material, el correcto registro de datos de masa que confirman el principio de ósmosis (aumento en medio hipotónico de $18{,}43\text{ g}$ a $18{,}78\text{ g}$ y disminución en hipertónico de $20{,}51\text{ g}$ a $13{,}88\text{ g}$) y la apropiada gestión de los residuos generados. |
 | Resultado | La patata aumentó su turgencia al absorber agua en el medio hipotónico, mientras que en el hipertónico perdió agua y firmeza. Esto refleja cómo la ósmosis provoca el movimiento del agua entre medios con distinta concentración|
 | Interpretación |En el medio hipotónico, la patata ganó agua y aumentó su turgencia, mientras que en el hipertónico perdió agua y se volvió más blanda. Esto demuestra cómo la ósmosis depende de la concentración del medio externo.|
 | Incidencias y acciones | En esta práctica no se ha presenciado ninguna incidencia |
