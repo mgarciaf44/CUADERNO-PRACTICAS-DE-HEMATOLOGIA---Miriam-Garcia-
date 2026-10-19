@@ -265,8 +265,10 @@ Responde individualmente y relaciona cada respuesta con datos, observaciones o i
 | Modalidad y origen de evidencia | Práctica real autorizada |
 | Materiales, equipo o fuente usados | Hemos utilizado: papel de filtro, pinzas, rotulador permanente, regla, frascos, probeta, varilla, cuchillo, balanza, vidiro de reloj, vaso de precipitado, agua destilada y sal |
 | Controles | [Resume o enlaza al apartado 9.1] |
-| Resultado | [Resume o enlaza al apartado 9.3] |
-| Interpretación | [Resume o enlaza al apartado 12] |
+| Resultado | La patata aumentó su turgencia al absorber agua en el medio hipotónico, mientras que en el hipertónico perdió agua y firmeza. Esto refleja cómo la ósmosis provoca el movimiento del agua entre medios con distinta concentración.
+|
+| Interpretación |En el medio hipotónico, la patata ganó agua y aumentó su turgencia, mientras que en el hipertónico perdió agua y se volvió más blanda. Esto demuestra cómo la ósmosis depende de la concentración del medio externo.
+ |
 | Incidencias y acciones | En esta práctica no se ha presenciado ninguna incidencia |
 | Ruta de residuos | Hemos desechado cada residuo generado en su contenedor correspondiente |
 | Estado de entrega | Entregado |
