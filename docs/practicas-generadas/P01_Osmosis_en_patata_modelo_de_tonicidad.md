@@ -145,9 +145,10 @@ Lo que ocurrirá o lo que espero observar es que cuando introduzca la patata en 
 
 | Observación, variable o cálculo | Dato/evidencia | Comentario |
 |---|---|---|
-| [Registro 1] | [Completa] | [Completa] |
-| [Registro 2] | [Completa] | [Completa] |
-| [Registro 3] | [Completa] | [Completa] |
+| Patata en el medio hipotónico | Evidencia | [Completa] |
+| Patata en el medio hipertónico| Evidencia | [Completa] |
+| Comparación de las patatas| Evidencia| [Completa] |
+| Cálculo de porcentajes|    | Dato | |           |
 
 ### 9.3 Resultado principal
 
