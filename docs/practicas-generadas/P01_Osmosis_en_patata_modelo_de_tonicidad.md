@@ -118,7 +118,7 @@ Cuando no se enlaza un PNT operativo local, estos documentos públicos aportan c
 | Comprobación | Registro |
 |---|---|
 | Autorización o modalidad asignada | Real autorizada |
-| PNT, fuente o material docente consultado | UT Southwestern Medical Center, Osmosis Demonstration Lab (PDF) |
+| PNT, fuente o material docente consultado | https://www.utsouthwestern.edu/media/other-activities/251270osmodemo.pdf |
 | Equipo/material realmente utilizado | Hemos utilizado: papel de filtro, pinzas, rotulador permanente, regla, frascos, probeta, varilla, cuchillo, balanza, vidiro de reloj, vaso de precipitado, agua destilada y sal |
 | Medidas de seguridad aplicadas | Pues hemos usado los EPI (bata y guantes) y un papel de filtro para no ensucier el medio de trabajo|
 | Condición de los datos (real/simulada/documental) | Real |
