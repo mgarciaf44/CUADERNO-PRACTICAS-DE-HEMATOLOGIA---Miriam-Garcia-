@@ -147,7 +147,6 @@ Lo que ocurrirá o lo que espero observar es que cuando introduzca la patata en 
 |---|---|---|
 | Patata en el medio hipotónico | Evidencia |Se observa que el agua ha entrado en las células de la patata por ósmosis, haciendo que aumente su turgencia, de manera que al principio pesaba la patata 18,43 g y al final de la práctica tras esperar 48 horas, pesa 18.79g |
 | Patata en el medio hipertónico| Evidencia | Se observa que el agua ha salido de las células de la patata hacia el exterior, provocando que pierda turgencia de manera que al principio pesaba la patata 20,51g y al final pesa 13,88g
-|
 | Comparación de las patatas| Evidencia| Los cambios observados (diferencia de tamaño, masa y textura) se deben al movimiento del agua a través de las membranas celulares |
 | Cálculo de porcentajes    | Dato     | Para saber el porcentaje de agua que hemos ganado o perdido tras realizar la práctica restamos a la masa final la masa inicial, el resultado le dividimos entre la masa inicial y por último multiplicamos por 100. En el medio de hipotónico aumentó la masa 1,95% y en el medio hipertónico se perdió 32.33% de la masa inicial |
 
