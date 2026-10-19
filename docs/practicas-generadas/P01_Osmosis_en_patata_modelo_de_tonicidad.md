@@ -164,7 +164,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Archivo previsto:** `../assets/P01/P01_01_preparacion_medios.jpg`
 - **Texto alternativo:** Preparación y rotulado del agua destilada y de la disolución de NaCl al 5 %.
 - **Pie de foto:** Preparación de 100 mL de disolución de NaCl al 5 % (m/v) y rotulado de ambos medios: agua destilada (hipotónico) y NaCl (hipertónico).
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Imagen del alumnado:** 
 
 ![Preparación y rotulado del agua destilada y de la disolución de NaCl al 5 %.](../assets/P01/P01_01_preparacion_medios.jpg)
 
@@ -175,7 +175,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Archivo previsto:** `../assets/P01/P01_02_corte_porciones.jpg`
 - **Texto alternativo:** Corte supervisado de porciones prismáticas de patata de 3 × 3 × 0,8 cm.
 - **Pie de foto:** Corte con bisturí o cuchilla y regla de seis porciones de patata sin piel, con dimensiones aproximadas de 3 × 3 × 0,8 cm.
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Imagen del alumnado:** 
 
 ![Corte supervisado de porciones prismáticas de patata de 3 × 3 × 0,8 cm.](../assets/P01/P01_02_corte_porciones.jpg)
 
@@ -186,8 +186,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Archivo previsto:** `../assets/P01/P01_03_pesada_inmersion.jpg`
 - **Texto alternativo:** Pesada inicial de los grupos de patata e inmersión separada en cada medio.
 - **Pie de foto:** Registro de la masa inicial de cada grupo y colocación de tres porciones en cada recipiente, cubiertas por el medio correspondiente.
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
-
+- **Imagen del alumnado:** 
 ![Pesada inicial de los grupos de patata e inmersión separada en cada medio.](../assets/P01/P01_03_pesada_inmersion.jpg)
 
 *Figura 3. Grupos identificados al inicio de la inmersión en agua destilada y NaCl al 5 %.*
@@ -197,7 +196,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Archivo previsto:** `../assets/P01/P01_04_retirada_pesada_final.jpg`
 - **Texto alternativo:** Porciones retiradas tras 24 horas, secadas superficialmente y pesadas por condición.
 - **Pie de foto:** Tras 24 h, los grupos se retiran por separado, se secan con el mismo criterio y se registra la masa final de cada condición.
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Imagen del alumnado:** 
 
 ![Porciones retiradas tras 24 horas, secadas superficialmente y pesadas por condición.](../assets/P01/P01_04_retirada_pesada_final.jpg)
 
@@ -208,7 +207,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Archivo previsto:** `../assets/P01/P01_05_comparacion_resultados.jpg`
 - **Texto alternativo:** Comparación final de las porciones y de las masas iniciales y finales en ambos medios.
 - **Pie de foto:** Comparación de los grupos tras la inmersión y de sus masas iniciales y finales; anota el cambio observado sin extrapolarlo fuera del modelo vegetal.
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Imagen del alumnado:** 
 
 ![Comparación final de las porciones y de las masas iniciales y finales en ambos medios.](../assets/P01/P01_05_comparacion_resultados.jpg)
 
