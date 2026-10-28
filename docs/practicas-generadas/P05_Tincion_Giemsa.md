@@ -123,7 +123,7 @@ La obtención de sangre y la preparación de la extensión se documentan en [P03
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
 - **Nombre y apellidos:** [Escribe tu nombre y apellidos]
-- **Fecha real de realización:** [dd/mm/aaaa]
+- **Fecha real de realización:** 27/10/26
 - **Grupo:** [Indica tu grupo]
 - **Pareja de trabajo, si procede:** [Indica el nombre o «Trabajo individual»]
 - **Rol o tarea principal:** [Describe tu participación]
