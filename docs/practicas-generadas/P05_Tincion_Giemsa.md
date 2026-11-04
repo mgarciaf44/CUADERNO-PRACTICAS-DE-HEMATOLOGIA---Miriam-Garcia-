@@ -306,7 +306,7 @@ Responde individualmente y relaciona cada respuesta con datos, observaciones o i
 | Origen de sangre y anticoagulante | Sangre capilar propia |
 | Materiales, equipo o fuente usados | [Completa o «No aplica»] |
 | Controles | [Resume los controles aplicados y sus evidencias, si procede] |
-| Resultado | [Ir al punto 9.1:Registro de observaciones y cálculos]() |
+| Resultado | [Ir al punto 9.1:Registro de observaciones y cálculos](https://github.com/mgarciaf44/CUADERNO-PRACTICAS-DE-HEMATOLOGIA---Miriam-Garcia-/blob/main/docs/practicas-generadas/P05_Tincion_Giemsa.md#91-registro-de-observaciones-y-c%C3%A1lculos) |
 | Interpretación | [Resume o enlaza al apartado 12] |
 | Incidencias y acciones | [Resume o enlaza al apartado 11] |
 | Ruta de residuos | [Completa o «No aplica»] |
