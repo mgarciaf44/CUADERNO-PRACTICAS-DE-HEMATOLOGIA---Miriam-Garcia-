@@ -122,15 +122,15 @@ La obtención de sangre y la preparación de la extensión se documentan en [P03
 
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
-- **Nombre y apellidos:** [Escribe tu nombre y apellidos]
+- **Nombre y apellidos:** Miriam García Fernáandez
 - **Fecha real de realización:** 27/10/26
-- **Grupo:** [Indica tu grupo]
-- **Pareja de trabajo, si procede:** [Indica el nombre o «Trabajo individual»]
-- **Rol o tarea principal:** [Describe tu participación]
-- **Modalidad realmente realizada:** [Real autorizada sobre el frotis de P03 / demostración / simulada / documental; describe]
-- **Origen de la sangre:** [Muestra EDTA residual cedida para docencia por el Banco de Sangre de Extremadura/SES / sangre capilar propia recogida en P03]
-- **Anticoagulante:** [EDTA / heparina / No consta]
-- **Código no identificativo del frotis P03:** [Completa]
+- **Grupo:** Grupo 3
+- **Pareja de trabajo, si procede:** Trabajo por pareja: Paula y Miriam 
+- **Rol o tarea principal:** Realizar la tinción de Giemsa sobre mi propio frotis sanguíneo
+- **Modalidad realmente realizada:** Real autorizada sobre el frotis de P03
+- **Origen de la sangre:** Sangre capilar propia
+- **Anticoagulante:** No consta
+- **Código no identificativo del frotis P03:** He realizado un frotis nuevo
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -260,7 +260,7 @@ Incluye entre **5 y 8 evidencias visuales** según la modalidad autorizada. Indi
 
 | Incidencia, error o duda | Posible causa | Medida aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe «No se detectaron incidencias»] | [Completa] | [Completa] | [Sí / No; explica] |
+| No se detectaron incidencias | |  | No|
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -301,12 +301,12 @@ Responde individualmente y relaciona cada respuesta con datos, observaciones o i
 | Identificador de práctica | `P05` |
 | Fecha | [dd/mm/aaaa] |
 | UD / RA / CE | `UD1 / RA01 / CE01.a, CE01.c, CE01.d, CE01.e, CE01.f` |
-| Agrupamiento | [Individual / pareja; especifica] |
+| Agrupamiento |Pareja: Paula y Miriam|
 | Modalidad y origen de evidencia | [Completa] |
-| Origen de sangre y anticoagulante | [Banco de Sangre de Extremadura/SES, muestra docente EDTA cedida, o sangre capilar propia de P03; código no identificativo, sin datos personales/clínicos] |
+| Origen de sangre y anticoagulante | Sangre capilar propia |
 | Materiales, equipo o fuente usados | [Completa o «No aplica»] |
 | Controles | [Resume los controles aplicados y sus evidencias, si procede] |
-| Resultado | [Resume o enlaza al apartado 9.1] |
+| Resultado | [Ir al punto 9.1:Registro de observaciones y cálculos]() |
 | Interpretación | [Resume o enlaza al apartado 12] |
 | Incidencias y acciones | [Resume o enlaza al apartado 11] |
 | Ruta de residuos | [Completa o «No aplica»] |
