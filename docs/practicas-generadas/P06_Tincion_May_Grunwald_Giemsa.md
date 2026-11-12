@@ -288,7 +288,7 @@ A partir de la preparación observada, indica qué células o estructuras celula
 
 Concluye qué ventajas e inconvenientes observas en la tinción de May-Grünwald-Giemsa con respecto a la tinción de Giemsa. Basa la comparación en la preparación realizada, el contraste y la diferenciación de los elementos formes, la secuencia de trabajo y cualquier limitación o incidencia observada. Distingue tus observaciones de la información teórica.
 
-[Escribe aquí tu conclusión comparativa.]
+ La tinción de May-Grünwald-Giemsa tiene la ventaja de ofrecer una buena diferenciación y contraste de las células sanguíneas gracias a la combinación de dos colorantes. Como inconveniente, necesita más pasos y tiempo que la tinción de Giemsa. En nuestra práctica, pudimos realizar la tinción y observar los elementos formes, aunque el resultado depende de hacer correctamente la extensión y respetar los tiempos. Teóricamente, permite una diferenciación más completa de las células.
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
