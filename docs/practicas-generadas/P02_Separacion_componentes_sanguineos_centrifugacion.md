@@ -152,11 +152,11 @@ Una vez centrifuge la muestra espero observar de forma clara las 3 partes o zona
 
 | Observación, variable o cálculo | Dato/evidencia | Unidad o criterio | Modalidad/origen | Comentario |
 |---|---|---|---|---|
-| Código anónimo de muestra | Evidencia | [Sin datos del donante] | [Real autorizada] | [Completa] |
-| Tubo, centrífuga, rotor y adaptador | Evidencia| [Marca/modelo] | [Real / alternativa] | [Completa] |
-| RCF, tiempo, temperatura y freno | Dato | [× g / min / °C / ajuste] | [PNT local o protocolo OMS] | [Completa] |
-| Aspecto antes y después del giro |Evidencia | [Descripción visual] | [Real / imagen / simulación] | [Completa] |
-| Fases reconocidas y transferencia de plasma |Evidencia| [Posición / volumen si se mide] | [Real / demostración / documental] | [Completa] |
+| Código anónimo de muestra | Evidencia | Código muestra de sangre: E001026048678] | Real autorizada | |
+| Tubo, centrífuga, rotor y adaptador | Evidencia| Nahita | Real ||
+| RCF, tiempo, temperatura y freno | Dato | [× g / 15 min / tº ambiente  | [PNT local o protocolo OMS] | [Completa] |
+| Aspecto antes y después del giro |Evidencia | Antes del giro se observaban las 3 zonas menos diferenciadas, em cambio tras la centrifugación se observaban las 3 zonas diferenciadas correctamente | Real |  |
+| Fases reconocidas y transferencia de plasma |Evidencia| [Posición / volumen si se mide] | Real|  |
 
 ### 9.3 Resultado principal
 
