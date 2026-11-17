@@ -112,14 +112,18 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | [Enumera el instrumental que vas a utilizar] |
-| Equipos | [Enumera los equipos que vas a utilizar] |
-| Reactivos/materiales | [Enumera los reactivos y materiales que vas a utilizar] |
+| Instrumental | El instrumental utilizado es: gradilla, tubo de ensayo, puntas de pipeta, cristalizador, puente, portaobjetos, vaso de precipitados, tubo capilar y recipiente para desechar puntas de pipeta|
+| Equipos | Micropipeta y microscopio óptico |
+| Reactivos/materiales | Hemos utilizado: May Grunwald y Giemsa además de alcohol y agua destilada. Y los materiales utilizados son: papel de filtro, papel absorbente, lancetas y pipeta pasteur |
 
 | Residuo previsto | Tipo |
 |---|---|
-| [Enumera un residuo por fila; añade las filas necesarias o escribe «No aplica»] | [Urbanos o asimilables a los urbanos / Punzocortantes / Biológicos o infecciosos] |
-
+|Lanceta |Punzocortantes|
+|Tubo capilar|Punzocortantes|
+|Papel de filtro|Biológico (si contiene sangre)|
+|Pipeta pasteur|Residuos químicos|
+|Punta de micropipeta|Residuos químicos|
+|Papeles y materiales no contaminados|Asimilable a lo urbano|
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
 ### 9.1 Registro de observaciones y cálculos
@@ -128,9 +132,9 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | [Indica qué calculas, los datos de partida con unidades, la fórmula u operación y el resultado con unidades] |
-| Configuración de equipos (si procede) | [Indica el equipo, los parámetros utilizados y sus valores con unidades cuando corresponda] |
-| Características del producto o resultado final | [Describe el producto obtenido o los hallazgos observados; incluye valores y unidades cuando corresponda, su origen y las limitaciones del resultado] |
+| Cálculos (si procede) |  Los cálculos necesarios en esta práctica se realizan para llevar a cabo la solución de Giemsa, en proporción 1/10 con agua destilada y Giemsa puro. Como se necesitan 2 ml de solución por cada extensión, y cada una va a realizar 2 tinciones, utilizaremos 8 ml de solución de Giemsa. Así, mezclamos 0,8 ml de Giemsa puro y 7,2 ml de agua destilada. |
+| Configuración de equipos (si procede) |  El equipo necesario que se utiliza es la micropipeta de 100 a 1000 μm. Hay que calibrar el volumen que se depositará. |
+| Características del producto o resultado final |  Al observar al microscopio el frotis seco y teñido se distinguen los tipos celulares sanguíneos, distinguiendo el fondo, los núcleos, citoplasmas y gránulos.  |
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
