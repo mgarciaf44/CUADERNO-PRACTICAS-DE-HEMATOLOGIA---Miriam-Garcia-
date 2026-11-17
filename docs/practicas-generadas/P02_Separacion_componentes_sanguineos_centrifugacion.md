@@ -271,11 +271,11 @@ Responde individualmente y relaciona cada respuesta con datos, observaciones o i
 | Fecha | [dd/mm/aaaa] |
 | UD / RA / CE | `UD7 / RA07 / CE07.c` |
 | Agrupamiento | [Individual / pareja; especifica] |
-| Modalidad y origen de evidencia | [Completa] |
+| Modalidad y origen de evidencia | Práctica real autorizada|
 | Materiales, equipo o fuente usados | [Completa o «No aplica»] |
-| Controles | [Resume o enlaza al apartado 9.1] |
-| Resultado | [Resume o enlaza al apartado 9.3] |
-| Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias y acciones | [Resume o enlaza al apartado 11] |
+| Controles | [Ir al punto 9.1:Comprobación de calidad] |
+| Resultado | [Ir al punto 9.3:Resultado principal] |
+| Interpretación | [Ir al punto 12:Interpretación técnica] |
+| Incidencias y acciones | [Ir al punto 11:Incidencias, errores y medidas correctoras] |
 | Ruta de residuos | [Completa o «No aplica»] |
 | Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
