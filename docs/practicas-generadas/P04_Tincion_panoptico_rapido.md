@@ -100,13 +100,13 @@ El frotis sanguíneo debe proceder de la [preparación P03](P03_Preparacion_exte
 
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
-- **Nombre y apellidos:** [Escribe tu nombre y apellidos]
-- **Fecha real de realización:** [dd/mm/aaaa]
-- **Grupo:** [Indica tu grupo]
-- **Pareja de trabajo, si procede:** [Indica el nombre o «Trabajo individual»]
-- **Rol o tarea principal:** [Describe tu participación]
-- **Modalidad realmente realizada:** [Real autorizada / demostración / simulada / documental; describe]
-- **Código o descripción del material/dataset:** [Completa sin incluir datos personales o clínicos]
+- **Nombre y apellidos:** Miriam García Fernández
+- **Fecha real de realización:** 20/10/26
+- **Grupo:** G3
+- **Pareja de trabajo, si procede:** Trabajo individual 
+- **Rol o tarea principal:** Práctica completa: preparación, frotis, tinción y observación al microscopio
+- **Modalidad realmente realizada:** Real autorizada
+- **Código o descripción del material/dataset:** Muestra de sangre con antigoagulanate heparina
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -116,15 +116,15 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | [Portaobjetos con frotis P03, puente/gradilla de tinción, tres recipientes compatibles de boca ancha, papel absorbente, frasco lavador, pipeta Pasteur solo si el protocolo la requiere] |
-| Equipos | [Microscopio óptico; objetivo utilizado y aceite de inmersión si procede] |
-| Reactivos/materiales | [Kit panóptico rápido nº 1, nº 2 y nº 3; tampón/líquido de aclarado autorizado; EPI según FDS/PNT] |
+| Instrumental |Portaobjetos con frotis P03, cuatro recipientes compatibles de boca ancha (anaclín) y frasco lavador. |
+| Equipos | Microscopio óptico, objetivo de 40x. No procede aceite de inmersión |
+| Reactivos/materiales | Kit panóptico rápido; metanol, eosina y azul de metileno, por último agua destilada, guantes y bata como EPI y de materiales hemos usado pipeta Pasteur, papel de filtro y papel absorbente. |
 
 | Residuo previsto | Tipo |
 |---|---|
-| [Material desechable con sangre] | [Biológicos o infecciosos] |
-| [Portaobjetos roto contaminado, si lo hubiera] | [Punzocortantes] |
-| [Residuos no contaminados que el centro permita] | [Urbanos o asimilables a los urbanos] |
+| [Material desechable con sangre] |Biológicos |
+| [Portaobjetos roto contaminado, si lo hubiera] | Punzocortantes |
+| [Residuos no contaminados que el centro permita] | Asimilable a lo urbano |
 
 Las soluciones de tinción y el papel con restos de reactivo pueden ser residuos químicos peligrosos: no se incluyen en los tres tipos de la tabla y se gestionan por la ruta específica que determinen las FDS y el centro. Escribe «No aplica» en las filas que no correspondan.
 
@@ -136,9 +136,9 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | [No aplica, salvo cálculo expresamente solicitado por el docente] |
-| Configuración de equipos (si procede) | [Identifica microscopio y objetivo empleados; anota solo la configuración realmente usada y el uso de aceite si procede] |
-| Características del producto o resultado final | [Describe zona de lectura, contraste, fondo, precipitados, artefactos y conservación celular; indica código P03, origen/anticoagulante, modalidad, control disponible e incidencias. No interpretes como diagnóstico.] |
+| Cálculos (si procede) | No aplica, porque no se realizaron cálculos en esta práctica |
+| Configuración de equipos (si procede) | Se utilizó un microscopio óptico para observar la extensión sanguínea. El objetivo usado es de 40x y no se aplicó aceite de inmersión |
+| Características del producto o resultado final | Se observó un frotis sanguíneo procedente de la práctica P03, a partir de una muestra de sangre con anticoagulante heparina. Tras realizar la tinción, los elementos presentaban una coloración demasiado intensa y dificultó la diferenciación de algunas estructuras celulares. La preparación se observó mediante microscopía óptica. |
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
@@ -269,19 +269,19 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 
 | Incidencia, error o duda | Posible causa | Medida aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe «No se detectaron incidencias»] | [Completa] | [Completa] | [Sí / No; explica] |
+| Elementos formes demasiado teñidos| Se debe a que he mantenido más de 1 segundo el portaobjetos dentro de los colorantes | Para la próxima tinción que hagamos, se deberá controlar más el tiempo de tinción| No|
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Reconocer la secuencia funcional de fijación/tinción y evaluar una preparación por contraste, precipitados, artefactos y zona de lectura. Interpreta los hallazgos usando los controles y evidencias. Separa observación, cálculo, hipótesis e información no disponible; no excedas el alcance didáctico ni formules un diagnóstico individual.
 
-[Escribe aquí tu interpretación técnica.]
+La tinción panóptico rápido se realizó: fijando con metanol, tiñendo con eosina y después con azul de metileno y al final lo aclaramos con agua destilada. Al observar la preparación al microscopio, se comprobó que los elementos formes de la sangre presentaban una coloración intensa. Esto se debe al exceso de tiempo de inmersión en los colorantes, que dificultó la diferenciación de algunas estructuras celulares. La eosina permite teñir de tonos rosas estructuras como la hemoglobina de los eritrocitos, mientras que el azul de metileno tiñe de tonos azuladas o violáceas los núcleos y otras estructuras celulares. Como hipótesis, se considera que respetar los tiempos de inmersión indicados habría permitido obtener un contraste adecuado.
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 ¿En qué medida el procedimiento aplicado a tu frotis de P03 permitió alcanzar el objetivo de obtener una tinción valorable? Justifica tu valoración a partir del resultado observado y señala la limitación que más condicionó la conclusión.
 
-[Escribe aquí tu conclusión.]
+El procedimiento nos permitió realizar la tinción y observar los elementos formes de la sangre al microscopio, por lo que se alcanzó el objetivo de la práctica, aunque el resultado no ha sido el mejor ya que las células tenían un color demasiado intenso debido a que se prolongó el tiempo de inmersión en los colorantes.
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -289,31 +289,31 @@ Responde individualmente y relaciona cada respuesta con datos, observaciones o i
 
 **1. Procedimiento:** Considerando que la técnica exige sumergir el portaobjetos 5 veces durante 1 segundo en cada uno de los tres reactivos, ¿qué consecuencias visuales tendría prolongar o reducir significativamente estos tiempos de inmersión?
 
-   [Respuesta del alumnado]
+Si se prolonga el tiempo de inmersión en los reactivos, las células pueden quedar demasiado teñidas y se verían de colores muy intensos debido al exceso de colorante y puede ser difícil distinguir las diferentes estructuras. Si se reduce el tiempo de inmersión la tinción sería insuficiente y las células quedarían poco teñidas, lo que dificulta la identificación de las estructuras de igual manera que en el caso anterior. Por ello, es importante respetar los tiempos establecidos para conseguir una tinción adecuada.
 
 **2. Interpretación:** Teniendo en cuenta que la eosina (Panóptico n.º 2) tiñe de rosáceo las estructuras básicas y el Panóptico n.º 3 tiñe de azulado las estructuras ácidas, ¿qué orgánulos o tipos celulares concretos presentes en la sangre se deberían ver con cada color?
 
-   [Respuesta del alumnado]
+La eosina tiñe de tonos rosados las estructuras básicas como la hemoglobina de los eritrocitos y los gránulos de los eosinófilos mientras que el azul de metileno tiñe de tonos azules o violáceos las estructuras ácidas como los leucocitos por la presencia de ácidos nucleicos. También permite observar el citoplasma de los linfocitos, granulocitos como basófilos y neutrófilos y monocitos.
 
 **3. Conclusiones:** Imagina que concluyes que el resultado anómalo se debió a que la sangre era antigua. ¿Qué pruebas o evidencias visuales de tu observación microscópica te permitieron descartar que el error estuviera en una mala ejecución de la extensión sanguínea inicial?
 
-   [Respuesta del alumnado]
+Se comprobaría que la extensión presenta un grosor adecuado y que presenta las tres partes diferenciadas de un frotis sanguíneo para que se pueda observar de manera adecuada. Además tendríamos que comprobar que los bordes sean regulares y que no existan estrías. Si el resultado anómalo no se debe a ninguna de estas características, concluiríamos que el error se debe a la antigüedad de la sangre.
 
 **4. Aprendizaje y transferencia:** ¿Qué paso específico del proceso manual (la realización del frotis inicial, tinción, observación) crees que debes seguir perfeccionando para asegurar el éxito en futuras extensiones sanguíneas?
 
-   [Respuesta del alumnado]
+La tinción, ya que he teñido demasiado tiempo la muestra y presentan los elementos formes, una coloración muy intensa que se debe corregir en posteriores prácticas
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P04` |
-| Fecha | [dd/mm/aaaa] |
+| Fecha | 20/10/26 |
 | UD / RA / CE | `UD1 / RA01 / CE01.c, CE01.d, CE01.f` |
-| Agrupamiento | [Individual / pareja; especifica] |
-| Modalidad y origen de evidencia | [Completa] |
-| Materiales, equipo o fuente usados | [Completa o «No aplica»] |
-| Controles | [Resume los controles aplicados y sus evidencias, si procede] |
+| Agrupamiento | Individual |
+| Modalidad y origen de evidencia | Real autorizada, y la sangre es propia |
+| Materiales, equipo o fuente usados |Instrumental:	Portaobjetos con frotis P03, cuatro recipientes compatibles de boca ancha (anaclín) y frasco lavador. Equipos:	Microscopio óptico. Reactivos/materiales:	Kit panóptico rápido; metanol, eosina y azul de metileno, por último agua destilada, guantes y bata como EPI y de materiales hemos usado pipeta Pasteur, papel de filtro y papel absorbente.  |
+| Controles | Se comprobó la identificación e integridad del portaobjetos y se siguió el procedimiento de tinción establecido, respetando el orden de las soluciones colorantes. Como evidencia, se realizó la observación al microscopio de la preparación. |
 | Resultado | [Resume o enlaza al apartado 9.1] |
 | Interpretación | [Resume o enlaza al apartado 12] |
 | Incidencias y acciones | [Resume o enlaza al apartado 11] |
