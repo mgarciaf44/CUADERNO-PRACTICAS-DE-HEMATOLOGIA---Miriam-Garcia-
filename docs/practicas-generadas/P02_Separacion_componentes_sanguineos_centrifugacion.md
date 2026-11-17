@@ -275,7 +275,7 @@ Responde individualmente y relaciona cada respuesta con datos, observaciones o i
 | Materiales, equipo o fuente usados | [Completa o «No aplica»] |
 | Controles | [Ir al punto 9.1:Comprobación de calidad](https://github.com/mgarciaf44/CUADERNO-PRACTICAS-DE-HEMATOLOGIA---Miriam-Garcia-/blob/main/docs/practicas-generadas/P02_Separacion_componentes_sanguineos_centrifugacion.md#91-comprobaci%C3%B3n-de-calidad) |
 | Resultado | [Ir al punto 9.3:Resultado principal] |
-| Interpretación | [Ir al punto 12:Interpretación técnica] |
+| Interpretación | [Ir al punto 12:Interpretación técnica](https://github.com/mgarciaf44/CUADERNO-PRACTICAS-DE-HEMATOLOGIA---Miriam-Garcia-/blob/main/docs/practicas-generadas/P02_Separacion_componentes_sanguineos_centrifugacion.md#12-interpretaci%C3%B3n-t%C3%A9cnica-alumnado--rellenable--despu%C3%A9s) |
 | Incidencias y acciones | [Ir al punto 11:Incidencias, errores y medidas correctoras](https://github.com/mgarciaf44/CUADERNO-PRACTICAS-DE-HEMATOLOGIA---Miriam-Garcia-/blob/main/docs/practicas-generadas/P02_Separacion_componentes_sanguineos_centrifugacion.md#11-incidencias-errores-y-medidas-correctoras-alumnado--rellenable--durante) |
 | Ruta de residuos | [Completa o «No aplica»] |
 | Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
