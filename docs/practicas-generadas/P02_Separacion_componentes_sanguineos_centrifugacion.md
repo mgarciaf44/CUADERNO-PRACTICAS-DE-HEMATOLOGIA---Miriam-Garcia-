@@ -145,8 +145,8 @@ Una vez centrifuge la muestra espero observar de forma clara las 3 partes o zona
 |---|---|---|---|
 | Autorización, código anónimo y procedencia docente |Procedencia: banco de sangre| Si | [Completa sin datos identificativos] |
 | Integridad del tubo y compatibilidad con rotor/adaptador | Tubo en buen estado y correctamente colocado en el rotor| Si |El tubo era compatible con el equipo |
-| Parámetros transcritos del PNT o protocolo OMS y equilibrado | [Completa] | Si | [Completa] |
-| Transferencia, residuos y descontaminación según procedimiento y evaluación | [Completa] |Si | [Completa] |
+| Parámetros transcritos del PNT o protocolo OMS y equilibrado | [Ir al apartado de referencia técnica ](https://github.com/mgarciaf44/CUADERNO-PRACTICAS-DE-HEMATOLOGIA---Miriam-Garcia-/blob/main/docs/practicas-generadas/P02_Separacion_componentes_sanguineos_centrifugacion.md#referencia-t%C3%A9cnica) | Si |  |
+| Transferencia, residuos y descontaminación según procedimiento y evaluación | Realizada correctamente |Si | |
 
 ### 9.2 Registro de observaciones o cálculos
 
