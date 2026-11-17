@@ -314,8 +314,8 @@ La tinción, ya que he teñido demasiado tiempo la muestra y presentan los eleme
 | Modalidad y origen de evidencia | Real autorizada, y la sangre es propia |
 | Materiales, equipo o fuente usados |Instrumental:	Portaobjetos con frotis P03, cuatro recipientes compatibles de boca ancha (anaclín) y frasco lavador. Equipos:	Microscopio óptico. Reactivos/materiales:	Kit panóptico rápido; metanol, eosina y azul de metileno, por último agua destilada, guantes y bata como EPI y de materiales hemos usado pipeta Pasteur, papel de filtro y papel absorbente.  |
 | Controles | Se comprobó la identificación e integridad del portaobjetos y se siguió el procedimiento de tinción establecido, respetando el orden de las soluciones colorantes. Como evidencia, se realizó la observación al microscopio de la preparación. |
-| Resultado | [Resume o enlaza al apartado 9.1] |
-| Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias y acciones | [Resume o enlaza al apartado 11] |
-| Ruta de residuos | [Completa o «No aplica»] |
+| Resultado | [Ir al apartado 9.1] |
+| Interpretación | [Ir al apartado 12] |
+| Incidencias y acciones | [Ir al apartado 11] |
+| Ruta de residuos | Material desechable contaminado con sangre: contenedor de residuos biológicos. Portaobjetos: contenedor de residuos punzocortantes. Papel de filtro y papel absorbente sin restos de reactivos: residuos asimilables a urbanos. Restos de metanol y soluciones colorantes: contenedor específico para residuos químicos peligrosos. Nunca deben verterse al desagüe.|
 | Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
