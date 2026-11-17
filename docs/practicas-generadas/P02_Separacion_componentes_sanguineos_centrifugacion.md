@@ -125,9 +125,9 @@ La ficha no dispone del modelo de centrífuga, rotor ni referencia comercial exa
 |---|---|
 | Autorización de muestra real y código anónimo | Autorizada y código de la muestra:E001026048678  |
 | Procedimiento de centrifugación aplicado | https://iris.who.int/bitstream/handle/10665/65957/WHO_DIL_LAB_99.1_REV.2.pdf?sequence=1 |
-| Evaluación de riesgos y bioseguridad | [Medidas definidas con manual OMS y requisitos del centro; o modalidad alternativa] 
+| Evaluación de riesgos y bioseguridad |Medidas definidas con manual OMS y requisitos del centro
 | Compatibilidad tubo–rotor–centrífuga | Marca: Nahita Modelo: 2645 |
-| RCF, tiempo, temperatura y freno aplicados | [Transcribe del PNT o del protocolo OMS si no existe; indica fuente] |
+| RCF, tiempo, temperatura y freno aplicados | 2000 revoluciones x 15 min, a tº ambiente y freno moderado |
 | Protección, contención y gestión de residuos |Como hemos tenido que usar residuos biológicos debemos llevar a cabo una gestión de residuos especializada, es decir, debemos desechar cada utensilio manchado con resto biológico en su contenedor adecuado |
 | Condición de los datos (real/simulada/documental) | Real |
 
@@ -276,6 +276,6 @@ Responde individualmente y relaciona cada respuesta con datos, observaciones o i
 | Controles | [Ir al punto 9.1:Comprobación de calidad] |
 | Resultado | [Ir al punto 9.3:Resultado principal] |
 | Interpretación | [Ir al punto 12:Interpretación técnica] |
-| Incidencias y acciones | [Ir al punto 11:Incidencias, errores y medidas correctoras] |
+| Incidencias y acciones | [Ir al punto 11:Incidencias, errores y medidas correctoras](https://github.com/mgarciaf44/CUADERNO-PRACTICAS-DE-HEMATOLOGIA---Miriam-Garcia-/blob/main/docs/practicas-generadas/P02_Separacion_componentes_sanguineos_centrifugacion.md#11-incidencias-errores-y-medidas-correctoras-alumnado--rellenable--durante) |
 | Ruta de residuos | [Completa o «No aplica»] |
 | Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
