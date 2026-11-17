@@ -154,7 +154,7 @@ Una vez centrifuge la muestra espero observar de forma clara las 3 partes o zona
 |---|---|---|---|---|
 | Código anónimo de muestra | Evidencia | Código muestra de sangre: E001026048678] | Real autorizada | |
 | Tubo, centrífuga, rotor y adaptador | Evidencia| Nahita | Real ||
-| RCF, tiempo, temperatura y freno | Dato | [× g / 15 min / tº ambiente  | [PNT local o protocolo OMS] | [Completa] |
+| RCF, tiempo, temperatura y freno | Dato | [2000-3000g / 15 min / tº ambiente  | | [Completa] |
 | Aspecto antes y después del giro |Evidencia | Antes del giro se observaban las 3 zonas menos diferenciadas, em cambio tras la centrifugación se observaban las 3 zonas diferenciadas correctamente | Real |  |
 | Fases reconocidas y transferencia de plasma |Evidencia| [Posición / volumen si se mide] | Real|  |
 
