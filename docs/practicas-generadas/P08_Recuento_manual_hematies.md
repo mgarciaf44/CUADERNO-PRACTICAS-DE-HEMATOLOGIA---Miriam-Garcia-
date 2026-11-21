@@ -126,12 +126,13 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 |---|---|
 | Instrumental |micropipetas y puntas de micropipeta, gradilla y tubos, lancetas, vaso de precipitados y cubreobjetos|
 | Equipos |Cámara de Neubauer y microscopio óptico |
-| Reactivos/materiales | Papel de filtro |
+| Reactivos/materiales |  bata y EPI indicados por el centro; lanceta estéril de un solo uso, antiséptico autorizado, gasas y contenedor de punzocortantes|
 
 | Residuo previsto | Tipo |
 |---|---|
-| [Enumera un residuo por fila; añade las filas necesarias o escribe «No aplica»] | [Urbanos o asimilables a los urbanos / Punzocortantes / Biológicos o infecciosos] |
-
+| Lancetas | Punzocortantes|
+|Sandre diluida|Biológico pero no hay que tomar precauciones especiales|
+|Guantes|Asimilable a lo urbano|
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
 ### 9.1 Registro de observaciones y cálculos
