@@ -114,7 +114,7 @@ El procedimiento específico debe quedar contrastado con el modelo de cámara, e
 - **Pareja de trabajo, si procede:** Trabajo individual 
 - **Rol o tarea principal:** Realizar el recuento de hematíes
 - **Modalidad realmente realizada:** Real autorizada
-- **Código o descripción del material/dataset:** [Completa sin incluir datos personales o clínicos]
+- **Código o descripción del material/dataset:** Sangre propia 
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -124,9 +124,9 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | [Enumera el instrumental que vas a utilizar] |
-| Equipos | [Enumera los equipos que vas a utilizar] |
-| Reactivos/materiales | [Enumera los reactivos y materiales que vas a utilizar] |
+| Instrumental |micropipetas y puntas de micropipeta, gradilla y tubos, lancetas, vaso de precipitados y cubreobjetos|
+| Equipos |Cámara de Neubauer y microscopio óptico |
+| Reactivos/materiales | Papel de filtro |
 
 | Residuo previsto | Tipo |
 |---|---|
