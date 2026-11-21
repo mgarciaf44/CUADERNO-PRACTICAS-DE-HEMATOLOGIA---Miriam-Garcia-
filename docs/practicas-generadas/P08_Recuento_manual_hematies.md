@@ -270,7 +270,7 @@ Responde individualmente y relaciona cada respuesta con datos, observaciones o i
 | Materiales, equipo o fuente usados | Materiales: bata, EPI,  |
 | Controles | [Resume los controles aplicados y sus evidencias, si procede] |
 | Resultado | [Ir al apartado 9.1](https://github.com/mgarciaf44/CUADERNO-PRACTICAS-DE-HEMATOLOGIA---Miriam-Garcia-/blob/main/docs/practicas-generadas/P08_Recuento_manual_hematies.md#91-registro-de-observaciones-y-c%C3%A1lculos) |
-| Interpretación | [Ir al apartado 12]()
+| Interpretación | [Ir al apartado 12](https://github.com/mgarciaf44/CUADERNO-PRACTICAS-DE-HEMATOLOGIA---Miriam-Garcia-/blob/main/docs/practicas-generadas/P08_Recuento_manual_hematies.md#12-interpretaci%C3%B3n-t%C3%A9cnica-alumnado--rellenable--despu%C3%A9s)
 | Incidencias y acciones | [Ir al apartado 11](https://github.com/mgarciaf44/CUADERNO-PRACTICAS-DE-HEMATOLOGIA---Miriam-Garcia-/blob/main/docs/practicas-generadas/P08_Recuento_manual_hematies.md#11-incidencias-errores-y-medidas-correctoras-alumnado--rellenable--durante)|
 | Ruta de residuos | [Completa o «No aplica»] |
 | Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |ç
