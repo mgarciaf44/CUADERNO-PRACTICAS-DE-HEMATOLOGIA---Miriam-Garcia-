@@ -263,14 +263,14 @@ Responde individualmente y relaciona cada respuesta con datos, observaciones o i
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P08` |
-| Fecha | [dd/mm/aaaa] |
+| Fecha | 19/11/26 |
 | UD / RA / CE | `UD4 / RA03 / CE03.d, CE03.g` |
-| Agrupamiento | [Individual / pareja; especifica] |
-| Modalidad y origen de evidencia | [Completa] |
-| Materiales, equipo o fuente usados | [Completa o «No aplica»] |
+| Agrupamiento | Recuento individual pero preparación de dilución y cámara grupal: Ariadna, Paula y Miriam |
+| Modalidad y origen de evidencia | Recuento real supervisado con sangre capilar propia |
+| Materiales, equipo o fuente usados | Materiales: bata, EPI,  |
 | Controles | [Resume los controles aplicados y sus evidencias, si procede] |
-| Resultado | [Resume o enlaza al apartado 9.1] |
-| Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias y acciones | [Resume o enlaza al apartado 11] |
+| Resultado | [Ir al apartado 9.1]() |
+| Interpretación | [Ir al apartado 12]|() |
+| Incidencias y acciones | [Ir al apartado 11]()|
 | Ruta de residuos | [Completa o «No aplica»] |
 | Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |ç
