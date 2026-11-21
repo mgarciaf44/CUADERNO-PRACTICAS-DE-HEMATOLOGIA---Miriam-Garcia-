@@ -162,8 +162,7 @@ Registra visualmente las operaciones realizadas con **8 evidencias** que cubren 
 - **Archivo previsto:** `../assets/P08/P08_02_dilucion.jpg`
 - **Texto alternativo:** Preparación de 0,5 mL de sangre diluida para el recuento de hematíes.
 - **Pie de foto:** [Indica si se preparó dilución 1:200 o 1:100, el diluyente y la modalidad/origen de la muestra; no muestres datos identificativos.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
-
+- **Imagen del alumnado:** Cuadrante superior izquiero en el microscopio (inferior derecho en la cámara)
 ![Preparación de la dilución de sangre para el recuento de hematíes.](../assets/P08/P08_02_dilucion.jpg)
 
 ### Imagen 3 — Carga de la cámara
