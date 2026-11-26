@@ -78,14 +78,13 @@ La actividad es exclusivamente documental. Se fija RBC en 10¹²/L, Hb en g/L, H
 Fecha de consulta de las referencias enlazadas: **24/11/2026**.
 # Tu cuaderno de prácticas
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
-- **Nombre y apellidos:** [Escribe tu nombre y apellidos]
-- **Fecha real de realización:** [dd/mm/aaaa]
-- **Grupo:** [Indica tu grupo]
-- **Pareja de trabajo, si procede:** [Indica el nombre o «Trabajo individual»]
-- **Rol o tarea principal:** [Describe tu participación]
-- **Modalidad realmente realizada:** [Real autorizada / demostración / simulada / documental; describe]
-- **Caso elegido:** [A / B / C / D; solo uno]
-- **Código o descripción del material/dataset:** [Caso ficticio P12; no incluyas datos personales o clínicos]
+- **Nombre y apellidos:** Miriam García Fernández
+- **Fecha real de realización:** 26/11/26
+- **Grupo:** G3
+- **Pareja de trabajo, si procede:** Trabajo individual 
+- **Rol o tarea principal:** Realizar el cálculo de todos los índices eritrocitarios
+- **Modalidad realmente realizada:** Real autorizada
+- **Código o descripción del material/dataset:** Caso ficticio P12
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 ### 8.1 Verificación previa
 Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No aplica» cuando corresponda. Para cada residuo, selecciona uno de los tres tipos indicados; confirma su gestión según las instrucciones del centro.
