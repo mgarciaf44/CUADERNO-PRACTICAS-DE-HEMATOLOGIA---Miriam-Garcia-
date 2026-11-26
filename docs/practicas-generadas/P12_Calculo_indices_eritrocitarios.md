@@ -90,12 +90,12 @@ Fecha de consulta de las referencias enlazadas: **24/11/2026**.
 Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No aplica» cuando corresponda. Para cada residuo, selecciona uno de los tres tipos indicados; confirma su gestión según las instrucciones del centro.
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | [Calculadora básica, si se utiliza; de lo contrario, «No aplica»] |
-| Equipos | No aplica; actividad documental sin analizador ni muestra. |
-| Reactivos/materiales | [Tabla del caso elegido, material de escritura y hoja auxiliar, si se utiliza] |
+| Instrumental | Calculadora |
+| Equipos |No vamos a emplear ningún equipo |
+| Reactivos/materiales | Tabla del caso elegido, papel y boli para realizar cálculos.|
 | Residuo previsto | Tipo |
 |---|---|
-| Papel usado, si se desecha | [Urbanos o asimilables a los urbanos / No aplica si se conserva] |
+| Papel usado, si se desecha | Urbano |
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 ### 9.1 Registro de observaciones y cálculos
 Completa **una sola** de las cuatro tablas. Los valores facilitados son ficticios y no se modifican. En las demás celdas vacías, escribe el nombre, la definición y la fórmula con sus unidades; en parámetros de entrada indica «dato facilitado/no se calcula». Calcula el valor solo cuando no esté proporcionado. Redondea los resultados a una cifra decimal.
@@ -107,12 +107,12 @@ Completa **una sola** de las cuatro tablas. Los valores facilitados son ficticio
 ### Caso A
 | Abreviatura del parámetro | Nombre del parámetro | Definición | Fórmula de cálculo | Valor |
 |---|---|---|---|---|
-| RBC |  |  |  | 3,60 × 10¹²/L |
-| Hb |  |  |  | 80 g/L |
-| Hct |  |  |  | 28 % |
-| VCM |  |  |  |  |
-| HCM |  |  |  |  |
-| CHCM |  |  |  |  |
+| RBC |Recuento total eritrocitario  |  |  | 3,60 × 10¹²/L |
+| Hb | Hemoglobina |  |  | 80 g/L |
+| Hct |  Hematocrito|  |  | 28 % |
+| VCM | Volumen corpuscular medio |  |  |  |
+| HCM | Hemoglobina corpuscular media |  |  |  |
+| CHCM | Concentración de hemoglobina corpuscular media |  |  |  |
 | DE_VCM | Desviación estándar de la distribución de volúmenes eritrocitarios |  |  | 14,8 fL |
 | RDW-CV |  |  |  |  |
 ### Caso B
