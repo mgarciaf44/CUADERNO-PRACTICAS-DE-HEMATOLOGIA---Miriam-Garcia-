@@ -130,13 +130,13 @@ Completa **una sola** de las cuatro tablas. Los valores facilitados son ficticio
 | Abreviatura del parámetro | Nombre del parámetro | Definición | Fórmula de cálculo | Valor |
 |---|---|---|---|---|
 | RBC | Recuento total eritrocitario |  |  | 3,20 × 10¹²/L |
-| Hb | Hemoglobina |  |  | 96 g/L |
+| Hb | Hemoglobina | Cantidad de hemoglobina por unidad de volumen |  | 96 g/L |
 | Hct | Hematocrito |  |  | 29 % |
 | VCM | Volumen corpuscular medio |  |  |  |
-| HCM | Hemoglobina corpuscular media |  |  |  |
+| HCM | Hemoglobina corpuscular media | Cantidad de hemoglobina presente en cada eritrocito |   |
 | CHCM | Concentración de hemoglobina corpuscular media |  |  |  |
 | DE_VCM | Desviación estándar de la distribución de volúmenes eritrocitarios |  |  | 11,5 fL |
-| RDW-CV |  |  |  |  |
+| RDW-CV | Amplitud de la distribución eritrocitaria |  |  |  |
 ### Caso D
 | Abreviatura del parámetro | Nombre del parámetro | Definición | Fórmula de cálculo | Valor |
 |---|---|---|---|---|
