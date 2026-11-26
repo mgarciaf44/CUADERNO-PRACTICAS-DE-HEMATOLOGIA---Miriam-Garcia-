@@ -107,12 +107,12 @@ Completa **una sola** de las cuatro tablas. Los valores facilitados son ficticio
 ### Caso A
 | Abreviatura del parámetro | Nombre del parámetro | Definición | Fórmula de cálculo | Valor |
 |---|---|---|---|---|
-| RBC |Recuento total eritrocitario  |  |  | 3,60 × 10¹²/L |
-| Hb | Hemoglobina |  |  | 80 g/L |
-| Hct |  Hematocrito|  |  | 28 % |
-| VCM | Volumen corpuscular medio |  |  |  |
-| HCM | Hemoglobina corpuscular media |  |  |  |
-| CHCM | Concentración de hemoglobina corpuscular media |  |  |  |
+| RBC | |  |  | 3,60 × 10¹²/L |
+| Hb | |  |  | 80 g/L |
+| Hct |  |  |  | 28 % |
+| VCM | |  |  |  |
+| HCM | |  |  |  |
+| CHCM |  |  |  |  |
 | DE_VCM | Desviación estándar de la distribución de volúmenes eritrocitarios |  |  | 14,8 fL |
 | RDW-CV |  |  |  |  |
 ### Caso B
@@ -129,12 +129,12 @@ Completa **una sola** de las cuatro tablas. Los valores facilitados son ficticio
 ### Caso C
 | Abreviatura del parámetro | Nombre del parámetro | Definición | Fórmula de cálculo | Valor |
 |---|---|---|---|---|
-| RBC |  |  |  | 3,20 × 10¹²/L |
-| Hb |  |  |  | 96 g/L |
-| Hct |  |  |  | 29 % |
-| VCM |  |  |  |  |
-| HCM |  |  |  |  |
-| CHCM |  |  |  |  |
+| RBC | Recuento total eritrocitario |  |  | 3,20 × 10¹²/L |
+| Hb | Hemoglobina |  |  | 96 g/L |
+| Hct | Hematocrito |  |  | 29 % |
+| VCM | Volumen corpuscular medio |  |  |  |
+| HCM | Hemoglobina corpuscular media |  |  |  |
+| CHCM | Concentración de hemoglobina corpuscular media |  |  |  |
 | DE_VCM | Desviación estándar de la distribución de volúmenes eritrocitarios |  |  | 11,5 fL |
 | RDW-CV |  |  |  |  |
 ### Caso D
