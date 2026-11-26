@@ -101,8 +101,8 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 Completa **una sola** de las cuatro tablas. Los valores facilitados son ficticios y no se modifican. En las demás celdas vacías, escribe el nombre, la definición y la fórmula con sus unidades; en parámetros de entrada indica «dato facilitado/no se calcula». Calcula el valor solo cuando no esté proporcionado. Redondea los resultados a una cifra decimal.
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | [Completa una tabla de caso; indica el código elegido] |
-| Configuración de equipos (si procede) | No aplica; no se utiliza analizador. Si empleas calculadora, anótalo como recurso documental. |
+| Cálculos (si procede) |Cálculos en tabla caso C|
+| Configuración de equipos (si procede) |Vamos a usar la calculadora |
 | Características del producto o resultado final | [En el apartado de interpretación, resume la clasificación obtenida y sus límites] |
 ### Caso A
 | Abreviatura del parámetro | Nombre del parámetro | Definición | Fórmula de cálculo | Valor |
