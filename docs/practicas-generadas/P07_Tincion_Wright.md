@@ -71,8 +71,8 @@ Fuentes consultadas el **01/12/2026**. Antes de la sesión, el docente confirma 
 # Tu cuaderno de prácticas
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 - **Nombre y apellidos:** [Escribe tu nombre y apellidos]
-- **Fecha real de realización:** [dd/mm/aaaa]
-- **Grupo:** [Indica tu grupo]
+- **Fecha real de realización:** 01/12/2026
+- **Grupo:** G3
 - **Pareja de trabajo, si procede:** [Indica el nombre o «Trabajo individual»]
 - **Rol o tarea principal:** [Describe tu participación]
 - **Modalidad realmente realizada:** [Tinción real supervisada / demostración / imagen docente; describe]
