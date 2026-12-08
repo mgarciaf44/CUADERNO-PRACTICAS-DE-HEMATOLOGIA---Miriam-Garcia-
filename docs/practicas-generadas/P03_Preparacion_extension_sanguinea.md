@@ -239,7 +239,7 @@ Es importante porque permite obtener una distribución adecuada de las células 
 
 **3. Conclusiones:** ¿Qué zona es la más importante de toda la extensión y por qué?
 
-La zona más importante es la conocida como zona óptima (que se sitúa en el uerpo de la extensión), donde los hematíes se encuentran distribuidos de manera más individualizada y permiten una mejor observación de la morfología celular.
+La zona más importante es la conocida como zona óptima (que se sitúa en el cuerpo de la extensión), donde los hematíes se encuentran distribuidos de manera más individualizada y permiten una mejor observación de la morfología celular.
 
 **4. Aprendizaje y transferencia:** ¿Qué mejorarías?
 
@@ -258,6 +258,6 @@ Aunque la extensión se realizó correctamente, intentaría mantener el mismo co
 | Controles | Identificación del portaobjetos y valoración de la distribución, grosor, homogeneidad y borde de pluma de la extensión.|
 | Resultado | [Ir al apartado 9.1](https://github.com/mgarciaf44/CUADERNO-PRACTICAS-DE-HEMATOLOGIA---Miriam-Garcia-/blob/main/docs/practicas-generadas/P03_Preparacion_extension_sanguinea.md#91-registro-de-observaciones-y-c%C3%A1lculos)|
 | Interpretación | [Ir al apartado 12]() |
-| Incidencias y acciones | [Ir al apartado 11]() |
+| Incidencias y acciones | [Ir al apartado 11](https://github.com/mgarciaf44/CUADERNO-PRACTICAS-DE-HEMATOLOGIA---Miriam-Garcia-/blob/main/docs/practicas-generadas/P03_Preparacion_extension_sanguinea.md#11-incidencias-errores-y-medidas-correctoras-alumnado--rellenable--durante) |
 | Ruta de residuos |Eliminación de lancetas y material contaminado según el circuito de residuos establecido por el centro.|
 | Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
