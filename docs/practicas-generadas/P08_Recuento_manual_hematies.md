@@ -141,12 +141,7 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | Se realizó el recuento de hematíes en cinco cuadrados medianos del cuadrado central de la cámara. Cuadrado 1: 27 
-Cuadrado 2: 20
-Cuadrado 3:  
-Cuadrado 4:
-Cuadrado 5: 
-Total (N): 
+| Cálculos (si procede) | Se realizó el recuento de hematíes en cinco cuadrados medianos del cuadrado central de la cámara. Cuadrado 1: 27 Cuadrado 2: 20 Cuadrado 3:  Cuadrado 4: Cuadrado 5: Total (N): 
 Dilución utilizada: 1:100 o 1:200. Se aplicó la fórmula correspondiente para calcular la concentración de hematíes por microlitro.
 
  |
