@@ -317,4 +317,4 @@ La tinción, ya que he teñido demasiado tiempo la muestra y presentan los eleme
 | Interpretación | [Ir al apartado 12](https://github.com/mgarciaf44/CUADERNO-PRACTICAS-DE-HEMATOLOGIA---Miriam-Garcia-/blob/main/docs/practicas-generadas/P04_Tincion_panoptico_rapido.md#12-interpretaci%C3%B3n-t%C3%A9cnica-alumnado--rellenable--despu%C3%A9s) |
 | Incidencias y acciones | [Ir al apartado 11](https://github.com/mgarciaf44/CUADERNO-PRACTICAS-DE-HEMATOLOGIA---Miriam-Garcia-/blob/main/docs/practicas-generadas/P04_Tincion_panoptico_rapido.md#11-incidencias-errores-y-medidas-correctoras-alumnado--rellenable--durante) |
 | Ruta de residuos | Material desechable contaminado con sangre: contenedor de residuos biológicos. Portaobjetos: contenedor de residuos punzocortantes. Papel de filtro y papel absorbente sin restos de reactivos: residuos asimilables a urbanos. Restos de metanol y soluciones colorantes: contenedor específico para residuos químicos peligrosos. Nunca deben verterse al desagüe.|
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Estado de entrega | Entregado |
