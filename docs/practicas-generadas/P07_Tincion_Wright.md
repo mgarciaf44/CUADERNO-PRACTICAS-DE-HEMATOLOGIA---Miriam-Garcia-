@@ -228,7 +228,7 @@ Para reducir los riesgos durante la práctica utilizaría bata, guantes y protec
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P07` |
-| Fecha | [dd/mm/aaaa] |
+| Fecha | 1/12/26 |
 | UD / RA / CE | `UD3 / RA01 / CE01.c, CE01.d, CE01.e, CE01.f` |
 | Agrupamiento |Grupo: Ariadna, Paula y Miriam |
 | Modalidad y origen de evidencia | Tinción real supervisada de un frotis sanguíneo preparado a partir de sangre capilar propia.|
@@ -238,4 +238,4 @@ Para reducir los riesgos durante la práctica utilizaría bata, guantes y protec
 | Interpretación | [Ir al apartado 12](https://github.com/mgarciaf44/CUADERNO-PRACTICAS-DE-HEMATOLOGIA---Miriam-Garcia-/blob/main/docs/practicas-generadas/P07_Tincion_Wright.md#12-interpretaci%C3%B3n-t%C3%A9cnica-alumnado--rellenable--despu%C3%A9s) |
 | Incidencias y acciones | [Ir al apartado 11](https://github.com/mgarciaf44/CUADERNO-PRACTICAS-DE-HEMATOLOGIA---Miriam-Garcia-/blob/main/docs/practicas-generadas/P07_Tincion_Wright.md#11-incidencias-errores-y-medidas-correctoras-alumnado--rellenable--durante) |
 | Ruta de residuos | Separación de residuos biológicos, químicos y punzocortantes según las normas del laboratorio |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Estado de entrega | Entregado |
