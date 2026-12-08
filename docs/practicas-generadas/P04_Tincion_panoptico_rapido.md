@@ -148,8 +148,8 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 
 - **Archivo previsto:** `../assets/P04/P04_01_materiales.jpg`
 - **Texto alternativo:** Materiales y equipos preparados para la tinción panóptico rápido.
-- **Pie de foto:** [Identifica el kit, los recipientes, el microscopio y el origen de la imagen.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Materiales empleados durante la práctica, inlcuyendo los reciientes de tinción, reactivos, microscopio y el material auxiliar
+- **Imagen del alumnado:** 
 
 ![Materiales y equipos preparados para la tinción panóptico rápido.](../assets/P04/P04_01_materiales.jpg)
 
@@ -159,8 +159,8 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 
 - **Archivo previsto:** `../assets/P04/P04_02_extension_previa.jpg`
 - **Texto alternativo:** Extensión sanguínea seca preparada en P03 antes de aplicar la tinción.
-- **Pie de foto:** [Indica el código no identificativo del frotis, su origen y si la imagen es propia o docente.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Extenaión sanguínea de la práctica anterior con su correcta identificación
+- **Imagen del alumnado:** 
 
 ![Extensión sanguínea seca preparada en P03 antes de aplicar la tinción.](../assets/P04/P04_02_extension_previa.jpg)
 
@@ -170,8 +170,8 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 
 - **Archivo previsto:** `../assets/P04/P04_03_inmersion_colorante.jpg`
 - **Texto alternativo:** Portaobjetos con el frotis sumergido en una de las soluciones panópticas.
-- **Pie de foto:** [Indica en cuál de las tres soluciones se realiza la inmersión y el origen de la imagen.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Inmersión del portaobjetos en el azul de metileno
+- **Imagen del alumnado:** 
 
 ![Portaobjetos con el frotis sumergido en una de las soluciones panópticas.](../assets/P04/P04_03_inmersion_colorante.jpg)
 
@@ -181,8 +181,8 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 
 - **Archivo previsto:** `../assets/P04/P04_04_extension_tenida.jpg`
 - **Texto alternativo:** Extensión sanguínea tras completar la tinción panóptico rápido y el secado.
-- **Pie de foto:** [Describe el aspecto general y la modalidad/origen de la imagen, sin atribuir hallazgos no observados.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Preparación sanguínea tras la tinción. Se observa una coloración demasiado intensa
+- **Imagen del alumnado:** 
 
 ![Extensión sanguínea tras completar la tinción panóptico rápido y el secado.](../assets/P04/P04_04_extension_tenida.jpg)
 
@@ -192,8 +192,8 @@ Incorpora las evidencias visuales indicadas a continuación, siempre que su capt
 
 - **Archivo previsto:** `../assets/P04/P04_05_eritrocito.jpg`
 - **Texto alternativo:** Eritrocito observado en una extensión sanguínea teñida con panóptico rápido.
-- **Pie de foto:** [Indica si la microfotografía procede de la preparación propia o de material docente autorizado; añade aumento o escala solo si se conocen.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Imagen microscópica de eritrocito
+- **Imagen del alumnado:**
 
 ![Eritrocito observado en una extensión sanguínea teñida con panóptico rápido.](../assets/P04/P04_05_eritrocito.jpg)
 
