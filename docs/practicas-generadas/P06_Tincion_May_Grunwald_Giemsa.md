@@ -325,7 +325,7 @@ La medida más eficaz es utilizar guantes, bata y gafas de protección durante l
 | Materiales, equipo o fuente usados |Gradilla, tubos de ensayo, puntas, cristalizador, puente, portaobjetos, vaso de precipitados, tubo capilar, pipeta Pasteur, micropipeta y microscopio óptico. |
 | Controles | Revisión de la extensión, preparación de los reactivos, secuencia de tinción y calidad de la observación. |
 | Resultado | [Ir al apartado 9.1](https://github.com/mgarciaf44/CUADERNO-PRACTICAS-DE-HEMATOLOGIA---Miriam-Garcia-/blob/main/docs/practicas-generadas/P06_Tincion_May_Grunwald_Giemsa.md#91-registro-de-observaciones-y-c%C3%A1lculos) |
-| Interpretación | [Ir al apartado 12] |
+| Interpretación | [Ir al apartado 12](https://github.com/mgarciaf44/CUADERNO-PRACTICAS-DE-HEMATOLOGIA---Miriam-Garcia-/blob/main/docs/practicas-generadas/P06_Tincion_May_Grunwald_Giemsa.md#12-interpretaci%C3%B3n-t%C3%A9cnica-alumnado--rellenable--despu%C3%A9s) |
 | Incidencias y acciones | [Ir al apartado 11](https://github.com/mgarciaf44/CUADERNO-PRACTICAS-DE-HEMATOLOGIA---Miriam-Garcia-/blob/main/docs/practicas-generadas/P06_Tincion_May_Grunwald_Giemsa.md#11-incidencias-errores-y-medidas-correctoras-alumnado--rellenable--durante) |
 | Ruta de residuos |Separación de residuos biológicos, químicos y punzocortantes según las normas del centro |
 | Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
