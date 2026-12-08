@@ -324,7 +324,7 @@ La medida más eficaz es utilizar guantes, bata y gafas de protección durante l
 | Modalidad y origen de evidencia | Real autorizada |
 | Materiales, equipo o fuente usados |Gradilla, tubos de ensayo, puntas, cristalizador, puente, portaobjetos, vaso de precipitados, tubo capilar, pipeta Pasteur, micropipeta y microscopio óptico. |
 | Controles | Revisión de la extensión, preparación de los reactivos, secuencia de tinción y calidad de la observación. |
-| Resultado | [Ir al apartado 9.1] |
+| Resultado | [Ir al apartado 9.1](https://github.com/mgarciaf44/CUADERNO-PRACTICAS-DE-HEMATOLOGIA---Miriam-Garcia-/blob/main/docs/practicas-generadas/P06_Tincion_May_Grunwald_Giemsa.md#91-registro-de-observaciones-y-c%C3%A1lculos) |
 | Interpretación | [Ir al apartado 12] |
 | Incidencias y acciones | [Ir al apartado 11] |
 | Ruta de residuos |Separación de residuos biológicos, químicos y punzocortantes según las normas del centro |
