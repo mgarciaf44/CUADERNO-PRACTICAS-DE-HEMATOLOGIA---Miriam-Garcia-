@@ -268,9 +268,9 @@ Responde individualmente y relaciona cada respuesta con datos, observaciones o i
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P02` |
-| Fecha | [dd/mm/aaaa] |
+| Fecha | 08/12/26 |
 | UD / RA / CE | `UD7 / RA07 / CE07.c` |
-| Agrupamiento | [Individual / pareja; especifica] |
+| Agrupamiento | Pareja: Paula Escobar y Miriam García |
 | Modalidad y origen de evidencia | Práctica real autorizada|
 | Materiales, equipo o fuente usados | [Completa o «No aplica»] |
 | Controles | [Ir al punto 9.1:Comprobación de calidad](https://github.com/mgarciaf44/CUADERNO-PRACTICAS-DE-HEMATOLOGIA---Miriam-Garcia-/blob/main/docs/practicas-generadas/P02_Separacion_componentes_sanguineos_centrifugacion.md#91-comprobaci%C3%B3n-de-calidad) |
