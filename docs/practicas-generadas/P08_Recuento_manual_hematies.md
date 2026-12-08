@@ -111,7 +111,7 @@ El procedimiento específico debe quedar contrastado con el modelo de cámara, e
 - **Nombre y apellidos:** Miriam García Fernández
 - **Fecha real de realización:** 19/11/26
 - **Grupo:** G3
-- **Pareja de trabajo, si procede:** Trabajo individual 
+- **Pareja de trabajo, si procede:** Trabajo individual en el recuento. Preparación de la dilución y de la cámara en grupo con Ariadna y Paula
 - **Rol o tarea principal:** Realizar el recuento de hematíes
 - **Modalidad realmente realizada:** Real autorizada
 - **Código o descripción del material/dataset:** Sangre propia 
@@ -142,8 +142,8 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 | Aspecto | Registro del alumnado |
 |---|---|
 | Cálculos (si procede) | [Registra por separado los recuentos de los cinco cuadrados y de ambos lados, dilución, fórmula, hematíes/µL, conversión a hematíes/L y comparación según el procedimiento específico] |
-| Configuración de equipos (si procede) | [Indica el equipo, los parámetros utilizados y sus valores con unidades cuando corresponda] |
-| Características del producto o resultado final | [Describe la distribución observada, concordancia entre lados, resultado con unidades, origen de la muestra e incidencias o limitaciones] |
+| Configuración de equipos (si procede) | Se utilizó un microscopio óptico para observar la retícula de la cámara Improved Neubauer y realizar el recuento de hematíes. |
+| Características del producto o resultado final | Se realizó el recuento de los hematíes presentes en las cinco áreas establecidas del cuadrado central. La concentración final se obtuvo teniendo en cuenta el número de células contadas, la dilución utilizada y el volumen de la cámara. |
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
@@ -230,13 +230,23 @@ Registra visualmente las operaciones realizadas con **8 evidencias** que cubren 
 
 Aplicar reglas de recuento, volumen, dilución y unidades a la muestra o modalidad asignada, y comprobar la coherencia de los registros. Interpreta los hallazgos usando los controles y evidencias. Separa observación, cálculo, hipótesis e información no disponible; no excedas el alcance didáctico ni formules un diagnóstico individual.
 
-[Escribe aquí tu interpretación técnica.]
+La práctica permitió realizar un recuento manual de hematíes mediante la cámara Improved Neubauer, utilizando una muestra de sangre capilar propia previamente diluida.
+El fundamento del método consiste en contar los hematíes presentes en un volumen conocido de la cámara. Para ello, se utilizan cinco cuadrados medianos del cuadrado central de la retícula, teniendo en cuenta la profundidad de la cámara y el factor de dilución aplicado.
+El resultado se obtiene mediante una fórmula que relaciona el número de células contadas con la dilución y el volumen observado. Por este motivo, es fundamental identificar correctamente las áreas de recuento, aplicar siempre la misma regla para las células situadas en los bordes y comprobar que la distribución de la muestra sea homogénea.
+La comparación de los recuentos realizados en ambos lados de la cámara permite valorar la concordancia y detectar posibles errores durante la preparación o la carga. Una distribución irregular, la presencia de burbujas o una dilución incorrecta pueden modificar el resultado final.
+Desde el punto de vista del laboratorio clínico, el recuento manual de hematíes permite comprender los principios de la cuantificación celular y la importancia de controlar las condiciones técnicas del procedimiento. Sin embargo, presenta limitaciones relacionadas con el volumen contado, la distribución de las células y la precisión del recuento. Por ello, el resultado obtenido en esta práctica tiene una finalidad didáctica y no debe utilizarse para establecer un diagnóstico clínico.
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Valora razonadamente si alcanzaste el objetivo y conecta tu conclusión con el recuento, los cálculos y el procedimiento realmente realizados. Explica qué evidencia la sostiene y cuáles fueron sus limitaciones.
 
-[Escribe aquí tu conclusión.]
+on la realización de esta práctica se ha podido conocer y aplicar el procedimiento de recuento manual de hematíes mediante la cámara Improved Neubauer.
+
+La actividad ha permitido trabajar con una muestra de sangre capilar propia, preparar una dilución y realizar la observación microscópica de la retícula para cuantificar los hematíes presentes en las áreas establecidas.
+
+Además, se ha comprendido la importancia de utilizar correctamente la cámara, respetar la dilución indicada, aplicar de forma uniforme las reglas de recuento y realizar los cálculos teniendo en cuenta el volumen y las unidades correspondientes.
+
+En conclusión, la práctica ha permitido desarrollar habilidades relacionadas con la cuantificación celular, el manejo del microscopio y la interpretación de resultados en hematología, destacando la importancia de la precisión y la trazabilidad en el laboratorio clínico.
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -244,19 +254,25 @@ Responde individualmente y relaciona cada respuesta con datos, observaciones o i
 
 **1. Procedimiento:** ¿Qué paso previo a la lectura al microscopio (homogeneización de la dilución, colocación del cubreobjetos o carga por capilaridad) resultó más crítico en tu caso y cómo verificaste que se ejecutó correctamente?
 
-   [Respuesta del alumnado]
+El paso más importante antes de comenzar la lectura microscópica es conseguir una preparación homogénea y una carga correcta de la cámara. La distribución de los hematíes debe ser uniforme para evitar diferencias entre las distintas áreas de recuento. También es importante comprobar que la cámara y el cubreobjetos estén correctamente colocados y que no existan burbujas o irregularidades que dificulten la observación.
 
 **2. Interpretación:** Si hubieras cometido un error al preparar la dilución (por ejemplo, aspirar aire con la micropipeta o confundir el factor de dilución 1:100 con 1:200), ¿cómo habría afectado numéricamente al resultado final en hematíes/µL y hematíes/L?
 
-   [Respuesta del alumnado]
+Un error al preparar la dilución puede modificar directamente el resultado final. Si se utiliza una dilución diferente de la que se introduce en la fórmula, el cálculo será incorrecto. Por ejemplo, aplicar el factor correspondiente a una dilución 1:200 cuando realmente se ha utilizado una 1:100 produciría un resultado erróneo. Por ello, es fundamental registrar correctamente la dilución y comprobar el factor antes de realizar el cálculo.
 
 **3. Conclusiones:** ¿Qué limitaciones inherentes al método de recuento manual en cámara de Neubauer (volumen contado, fatiga visual, error estadístico de distribución u otros) condicionan la precisión de tu conclusión final?
 
-   [Respuesta del alumnado]
+El recuento manual en cámara de Neubauer presenta limitaciones porque se analiza un volumen pequeño de muestra y el resultado depende de la distribución de las células. Además, pueden aparecer errores relacionados con la carga de la cámara, la identificación de los límites de los cuadrados o la fatiga visual durante el recuento. Estas limitaciones hacen necesario trabajar de forma ordenada, aplicar siempre las mismas reglas y comprobar la concordancia entre los lados de la cámara.
 
 **4. Aprendizaje y transferencia:** Si tuvieras que formar a un compañero que realiza esta práctica por primera vez, ¿qué tres consejos prácticos le darías basándote en los errores o dificultades que has encontrado hoy?
 
-   [Respuesta del alumnado]
+Le recomendaría tres aspectos fundamentales:
+
+Comprobar que la dilución está correctamente preparada y registrada antes de comenzar el recuento.
+
+Cargar la cámara siguiendo las indicaciones del fabricante y comprobar que la distribución de la muestra sea homogénea.
+
+Contar las células de forma sistemática, respetando la regla de los bordes y revisando los cálculos y las unidades antes de registrar el resultado final.
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
