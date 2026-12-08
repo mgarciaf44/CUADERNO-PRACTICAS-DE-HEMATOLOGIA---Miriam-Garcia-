@@ -111,8 +111,8 @@ Consulta de las referencias enlazadas: **12/10/2026**. No se ha identificado un 
 - **Nombre y apellidos:** Miriam García Fernández
 - **Fecha real de realización:** 15/10/26
 - **Grupo:** 2LCB
-- **Pareja de trabajo, si procede:** [Indica el nombre o «Trabajo individual»]
-- **Rol o tarea principal:** [Describe tu participación]
+- **Pareja de trabajo, si procede:** Trabajo individual 
+- **Rol o tarea principal:** Preparación de la muestra de sangre capilar propia y realización de la extensión sanguínea
 - **Modalidad realmente realizada:** Real autorizada
 - **Origen y código docente de la muestra:** Sangre propia 
 
@@ -124,14 +124,17 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 
 | Elemento | Listado del alumnado |
 |---|---|
-| Instrumental | [Enumera el instrumental que vas a utilizar] |
-| Equipos | [Enumera microscopio u otros equipos realmente autorizados; si no usas ninguno, «No aplica»] |
-| Reactivos/materiales | [Portaobjetos, extensor, material de transferencia autorizado, muestra aprobada, guantes, antiséptico si procede y material de limpieza] |
+| Instrumental | Portaobjetos, portaobjetos extensor, capilar de microhematocrito heparinizado, lanceta  y soporte para capilar. |
+| Equipos | No aplica|
+| Reactivos/materiales | Sangre capilar propia, antiséptico, gasas, guantes, apósito y material de limpieza|
 
 | Residuo previsto | Tipo |
 |---|---|
-| [Enumera un residuo por fila; añade las filas necesarias o escribe «No aplica»] | [Urbanos o asimilables a los urbanos / Punzocortantes / Biológicos o infecciosos] |
-
+| Lanceta |Punzocortantes |
+|Capilar|Punzocortantes|
+|Papel que contenga sangre|Biológicos o infecciosos|
+|Papel no contaminado|Urbanos o asimilable a lo urbano|
+|Guantes utilizados|Asimilable a lo urbano ( si no están manchados de sangre)|
 ## 9. Observaciones y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
 ### 9.1 Registro de observaciones y cálculos
@@ -140,9 +143,9 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | [Indica qué calculas, los datos de partida con unidades, la fórmula u operación y el resultado con unidades] |
-| Configuración de equipos (si procede) | [Indica el equipo, los parámetros utilizados y sus valores con unidades cuando corresponda] |
-| Características del producto o resultado final | [Número de extensiones y comparación de longitud, grosor, homogeneidad, estrías, agujeros y borde de pluma; origen y límites] |
+| Cálculos (si procede) | No aplica|
+| Configuración de equipos (si procede) | No aplica |
+| Características del producto o resultado final |Se obtuvo una extensión sanguínea correctamente realizada mediante la técnica en cuña. La preparación presentó una distribución homogénea, un grosor progresivamente decreciente y un borde de pluma bien definido, sin observarse defectos importantes que afectaran a su calidad técnica |
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
@@ -199,19 +202,26 @@ Puedes añadir hasta tres evidencias más si documentan otros pasos relevantes; 
 
 | Incidencia, error o duda | Posible causa | Medida aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| [Completa o escribe «No se detectaron incidencias»] | [Completa] | [Completa] | [Sí / No; explica] |
+| No se detectaron incidencias | |  | No|
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Compara tus extensiones y justifica cuál presenta mejor calidad técnica y qué defectos observas. Relaciona la valoración con el origen de la sangre, la técnica y las evidencias. No formules diagnóstico ni afirmes validez clínica.
 
-[Escribe aquí tu interpretación técnica.]
+La extensión sanguínea se realizó correctamente a partir de una muestra de sangre capilar propia mediante la técnica en cuña.
+El resultado presentó una distribución homogénea de la sangre sobre el portaobjetos, con un grosor progresivamente decreciente y un borde de pluma bien definido. Estas características indican que se controlaron adecuadamente los principales factores técnicos, como el volumen de la gota, la inclinación del extensor y la velocidad del movimiento.
+La zona próxima al borde de pluma es especialmente importante, ya que permite una mejor separación de los elementos celulares y facilita su posterior observación microscópica.
+Por tanto, la preparación presentó unas características técnicas adecuadas para una posible tinción y observación posterior, sin que ello implique una valoración diagnóstica.
+
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
 Valora razonadamente si alcanzaste el objetivo, conectando la calidad observada con el procedimiento y la evidencia registrada. Explica las limitaciones de la fuente y de la modalidad realmente realizada.
 
-[Escribe aquí tu conclusión.]
+La práctica se desarrolló correctamente y permitió alcanzar el objetivo propuesto: preparar una extensión sanguínea mediante la técnica en cuña utilizando una muestra de sangre capilar propia.
+Se obtuvo una preparación homogénea, con un grosor progresivo y un borde de pluma definido, lo que demuestra la importancia de controlar los diferentes factores que intervienen en esta técnica.
+Además, la actividad permitió adquirir destreza en la manipulación de muestras sanguíneas y comprender la importancia de preparar correctamente las extensiones para facilitar su posterior estudio en el laboratorio de Hematología.
+
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
@@ -219,33 +229,35 @@ Responde individualmente y relaciona tus respuestas con las observaciones e imá
 
 **1. Procedimiento:** ¿Qué decisiones sobre la técnica realizada (localización de la gota, volumen de la gota, inclinación del portaobjetos extensor, apoyo y fuerza del portaobjetos extensor, velocidad del movimiento extensor) influyeron más en la calidad del trabajo y cómo lo comprobaste?
 
-   [Respuesta del alumnado]
+Los factores que más influyeron fueron el tamaño de la gota de sangre, la inclinación del portaobjetos extensor y la velocidad del movimiento. Mantener un ángulo adecuado y realizar un desplazamiento continuo permitió distribuir la sangre de forma progresiva sobre el portaobjetos. La calidad se comprobó observando la uniformidad, el grosor y el borde de pluma de la extensión.
+
 
 **2. Interpretación:** ¿Por qué es importante realizar una extensión correcta?
 
-   [Respuesta del alumnado]
+Es importante porque permite obtener una distribución adecuada de las células sanguíneas para su posterior observación microscópica. Una extensión mal realizada puede provocar una distribución irregular de las células y dificultar su identificación y valoración morfológica.
+
 
 **3. Conclusiones:** ¿Qué zona es la más importante de toda la extensión y por qué?
 
-   [Respuesta del alumnado]
+La zona más importante es la conocida como zona óptima (que se sitúa en el uerpo de la extensión), donde los hematíes se encuentran distribuidos de manera más individualizada y permiten una mejor observación de la morfología celular.
 
 **4. Aprendizaje y transferencia:** ¿Qué mejorarías?
 
-   [Respuesta del alumnado]
+Aunque la extensión se realizó correctamente, intentaría mantener el mismo control de la técnica en futuras preparaciones, prestando especial atención al volumen de sangre, la inclinación del extensor y la uniformidad del movimiento.
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P03` |
-| Fecha | [dd/mm/aaaa] |
+| Fecha | 15/10/26 |
 | UD / RA / CE | `UD1 / RA01 / CE01.b, CE01.f` |
-| Agrupamiento | [Individual / pareja; especifica] |
-| Modalidad y origen de evidencia | [Completa] |
-| Materiales, equipo o fuente usados | [Completa o «No aplica»] |
-| Controles | [Resume los controles aplicados y sus evidencias, si procede] |
+| Agrupamiento |[Individual |
+| Modalidad y origen de evidencia |Ejecución real con sangre capilar propia.|
+| Materiales, equipo o fuente usados | Sangre capilar propia, capilar heparinizado, lanceta de seguridad, portaobjetos, extensor y material de protección|
+| Controles | Identificación del portaobjetos y valoración de la distribución, grosor, homogeneidad y borde de pluma de la extensión.|
 | Resultado | [Resume o enlaza al apartado 9.1] |
 | Interpretación | [Resume o enlaza al apartado 12] |
 | Incidencias y acciones | [Resume o enlaza al apartado 11] |
-| Ruta de residuos | [Completa o «No aplica»] |
+| Ruta de residuos |Eliminación de lancetas y material contaminado según el circuito de residuos establecido por el centro.|
 | Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
