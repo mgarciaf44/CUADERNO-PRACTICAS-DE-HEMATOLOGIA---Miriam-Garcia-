@@ -100,9 +100,9 @@ La práctica se realiza bajo supervisión docente, siguiendo el protocolo aproba
 - **Fecha real de realización:** 10/11/2026
 - **Grupo:** G3
 - **Pareja de trabajo, si procede:** Grupo: Ariadna, Paula y Miriam
-- **Rol o tarea principal:** [Describe tu participación]
+- **Rol o tarea principal:** Participación en la preparación de la extensión sanguínea, preparación de los reactivos y realización de la tinción May-Grünwald-Giemsa
 - **Modalidad realmente realizada:** Real autorizada
-- **Código o descripción del material/dataset:** [Completa sin incluir datos personales o clínicos]
+- **Código o descripción del material/dataset:** 
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -145,7 +145,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Archivo previsto:** `../assets/P06/P06_01_preparacion.jpg`
 - **Texto alternativo:** Documenta los materiales y la preparación inicial de la actividad asignada.
 - **Pie de foto:** [Describe lo que se observa en Tinción de May-Grünwald-Giemsa, el momento, el origen/modalidad y qué conclusión limitada apoya.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Imagen del alumnado:** 
 
 ![Documenta los materiales y la preparación inicial de la actividad asignada.](../assets/P06/P06_01_preparacion.jpg)
 
@@ -156,7 +156,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Archivo previsto:** `../assets/P06/P06_02_extension_sanguinea.jpg`
 - **Texto alternativo:** Extensión sanguínea extendida sobre un portaobjetos antes de la tinción.
 - **Pie de foto:** [Describe la preparación de la extensión y señala si se distinguen cabeza, cuerpo y cola. Indica procedencia/modalidad y la conclusión limitada que apoya.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Imagen del alumnado:**
 
 ![Extensión sanguínea extendida sobre un portaobjetos antes de la tinción.](../assets/P06/P06_02_extension_sanguinea.jpg)
 
@@ -167,7 +167,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Archivo previsto:** `../assets/P06/P06_03_adicion_may_grunwald.jpg`
 - **Texto alternativo:** Adición del colorante May-Grünwald sobre la extensión sanguínea durante el procedimiento de tinción.
 - **Pie de foto:** [Documenta la adición del colorante May-Grünwald y el momento de la secuencia. Indica procedencia/modalidad y la conclusión limitada que apoya.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Imagen del alumnado:** 
 
 ![Adición del colorante May-Grünwald sobre la extensión sanguínea durante el procedimiento de tinción.](../assets/P06/P06_03_adicion_may_grunwald.jpg)
 
@@ -178,7 +178,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Archivo previsto:** `../assets/P06/P06_04_extension_tenida.jpg`
 - **Texto alternativo:** Extensión sanguínea teñida y seca, preparada para su observación microscópica.
 - **Pie de foto:** [Describe el aspecto general de la preparación teñida y si presenta contraste adecuado. Indica procedencia/modalidad y la conclusión limitada que apoya.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Imagen del alumnado:** 
 
 ![Extensión sanguínea teñida y seca, preparada para su observación microscópica.](../assets/P06/P06_04_extension_tenida.jpg)
 
@@ -189,7 +189,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Archivo previsto:** `../assets/P06/P06_05_eritrocitos.jpg`
 - **Texto alternativo:** Eritrocitos observados en la extensión sanguínea teñida.
 - **Pie de foto:** [Describe la morfología y coloración observadas en los eritrocitos. Indica procedencia/modalidad y la conclusión limitada que apoya.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Imagen del alumnado:** 
 
 ![Eritrocitos observados en la extensión sanguínea teñida.](../assets/P06/P06_05_eritrocitos.jpg)
 
@@ -200,7 +200,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Archivo previsto:** `../assets/P06/P06_06_neutrofilo.jpg`
 - **Texto alternativo:** Neutrófilo observado en la extensión sanguínea teñida.
 - **Pie de foto:** [Describe los rasgos morfológicos y la coloración que permiten reconocer el neutrófilo. Indica procedencia/modalidad y la conclusión limitada que apoya.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Imagen del alumnado:**
 
 ![Neutrófilo observado en la extensión sanguínea teñida.](../assets/P06/P06_06_neutrofilo.jpg)
 
@@ -211,8 +211,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Archivo previsto:** `../assets/P06/P06_07_eosinofilo.jpg`
 - **Texto alternativo:** Eosinófilo observado en la extensión sanguínea teñida.
 - **Pie de foto:** [Describe los rasgos morfológicos y la coloración de los gránulos del eosinófilo. Indica procedencia/modalidad y la conclusión limitada que apoya.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
-
+- **Imagen del alumnado:** 
 ![Eosinófilo observado en la extensión sanguínea teñida.](../assets/P06/P06_07_eosinofilo.jpg)
 
 *Figura 7. Describe los rasgos morfológicos y la coloración de los gránulos del eosinófilo. Indica procedencia/modalidad; evita inferencias diagnósticas.*
@@ -222,7 +221,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Archivo previsto:** `../assets/P06/P06_08_basofilo.jpg`
 - **Texto alternativo:** Basófilo observado en la extensión sanguínea teñida.
 - **Pie de foto:** [Describe los rasgos morfológicos y la coloración de los gránulos del basófilo. Indica procedencia/modalidad y la conclusión limitada que apoya.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Imagen del alumnado:** 
 
 ![Basófilo observado en la extensión sanguínea teñida.](../assets/P06/P06_08_basofilo.jpg)
 
@@ -233,7 +232,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Archivo previsto:** `../assets/P06/P06_09_monocito.jpg`
 - **Texto alternativo:** Monocito observado en la extensión sanguínea teñida.
 - **Pie de foto:** [Describe la morfología y coloración observadas en el monocito. Indica procedencia/modalidad y la conclusión limitada que apoya.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Imagen del alumnado:** 
 
 ![Monocito observado en la extensión sanguínea teñida.](../assets/P06/P06_09_monocito.jpg)
 
@@ -244,7 +243,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Archivo previsto:** `../assets/P06/P06_10_linfocito.jpg`
 - **Texto alternativo:** Linfocito observado en la extensión sanguínea teñida.
 - **Pie de foto:** [Describe la morfología y coloración observadas en el linfocito. Indica procedencia/modalidad y la conclusión limitada que apoya.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Imagen del alumnado:** 
 
 ![Linfocito observado en la extensión sanguínea teñida.](../assets/P06/P06_10_linfocito.jpg)
 
@@ -255,7 +254,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Archivo previsto:** `../assets/P06/P06_11_plaqueta.jpg`
 - **Texto alternativo:** Plaqueta observada en la extensión sanguínea teñida.
 - **Pie de foto:** [Describe el aspecto y la coloración observados en la plaqueta. Indica procedencia/modalidad y la conclusión limitada que apoya.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Imagen del alumnado:** 
 
 ![Plaqueta observada en la extensión sanguínea teñida.](../assets/P06/P06_11_plaqueta.jpg)
 
@@ -266,7 +265,7 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Archivo previsto:** `../assets/P06/P06_12_gestion_residuos_colorantes.jpg`
 - **Texto alternativo:** Recipiente etiquetado para la segregación de residuos de colorantes conforme a las normas del centro.
 - **Pie de foto:** [Documenta la gestión de los residuos de colorantes sin mostrar datos personales ni prácticas inseguras. Indica procedencia/modalidad y la conclusión limitada que apoya.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Imagen del alumnado:** 
 
 ![Recipiente etiquetado para la segregación de residuos de colorantes conforme a las normas del centro.](../assets/P06/P06_12_gestion_residuos_colorantes.jpg)
 
@@ -319,14 +318,14 @@ La medida más eficaz es utilizar guantes, bata y gafas de protección durante l
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P06` |
-| Fecha | [dd/mm/aaaa] |
+| Fecha | 10/11/26 |
 | UD / RA / CE | `UD1 / RA01 / CE01.c, CE01.d, CE01.e, CE01.f` |
-| Agrupamiento | [Individual / pareja; especifica] |
-| Modalidad y origen de evidencia | [Completa] |
-| Materiales, equipo o fuente usados | [Completa o «No aplica»] |
-| Controles | [Resume los controles aplicados y sus evidencias, si procede] |
-| Resultado | [Resume o enlaza al apartado 9.1] |
-| Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias y acciones | [Resume o enlaza al apartado 11] |
-| Ruta de residuos | [Completa o «No aplica»] |
+| Agrupamiento |Grupo: Ariadna, Paula y Miriam |
+| Modalidad y origen de evidencia | Real autorizada |
+| Materiales, equipo o fuente usados |Gradilla, tubos de ensayo, puntas, cristalizador, puente, portaobjetos, vaso de precipitados, tubo capilar, pipeta Pasteur, micropipeta y microscopio óptico. |
+| Controles | Revisión de la extensión, preparación de los reactivos, secuencia de tinción y calidad de la observación. |
+| Resultado | [Ir al apartado 9.1] |
+| Interpretación | [Ir al apartado 12] |
+| Incidencias y acciones | [Ir al apartado 11] |
+| Ruta de residuos |Separación de residuos biológicos, químicos y punzocortantes según las normas del centro |
 | Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
