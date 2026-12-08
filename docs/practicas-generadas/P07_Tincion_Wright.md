@@ -229,7 +229,7 @@ Para reducir los riesgos durante la práctica utilizaría bata, guantes y protec
 | Materiales, equipo o fuente usados | Sangre capilar, colorante de Wright, tampón, portaobjetos, extensor, puente de tinción, pipetas Pasteur, microscopio óptico y aceite de inmersión. |
 | Controles | Comprobación del estado del reactivo, identificación de la muestra, seguimiento de las indicaciones del fabricante y valoración de la calidad de la tinción |
 | Resultado | [Ir al apartado 9.1](https://github.com/mgarciaf44/CUADERNO-PRACTICAS-DE-HEMATOLOGIA---Miriam-Garcia-/blob/main/docs/practicas-generadas/P07_Tincion_Wright.md#91-registro-de-observaciones-y-c%C3%A1lculos)|
-| Interpretación | [Ir al apartado 12]() |
+| Interpretación | [Ir al apartado 12](https://github.com/mgarciaf44/CUADERNO-PRACTICAS-DE-HEMATOLOGIA---Miriam-Garcia-/blob/main/docs/practicas-generadas/P07_Tincion_Wright.md#12-interpretaci%C3%B3n-t%C3%A9cnica-alumnado--rellenable--despu%C3%A9s) |
 | Incidencias y acciones | [Ir al apartado 11](https://github.com/mgarciaf44/CUADERNO-PRACTICAS-DE-HEMATOLOGIA---Miriam-Garcia-/blob/main/docs/practicas-generadas/P07_Tincion_Wright.md#11-incidencias-errores-y-medidas-correctoras-alumnado--rellenable--durante) |
 | Ruta de residuos | Separación de residuos biológicos, químicos y punzocortantes según las normas del laboratorio |
 | Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
