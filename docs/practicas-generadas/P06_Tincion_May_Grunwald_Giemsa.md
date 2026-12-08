@@ -102,7 +102,7 @@ La práctica se realiza bajo supervisión docente, siguiendo el protocolo aproba
 - **Pareja de trabajo, si procede:** Grupo: Ariadna, Paula y Miriam
 - **Rol o tarea principal:** Participación en la preparación de la extensión sanguínea, preparación de los reactivos y realización de la tinción May-Grünwald-Giemsa
 - **Modalidad realmente realizada:** Real autorizada
-- **Código o descripción del material/dataset:** 
+- **Código o descripción del material/dataset:** Muestra de sangre sin anticoagulante
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
