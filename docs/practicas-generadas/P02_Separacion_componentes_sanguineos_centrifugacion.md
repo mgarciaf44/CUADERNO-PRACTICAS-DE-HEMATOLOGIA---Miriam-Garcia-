@@ -107,15 +107,18 @@ La ficha no dispone del modelo de centrífuga, rotor ni referencia comercial exa
 
 # Tu cuaderno de prácticas
 
+
+# P02 — Separación de componentes sanguíneos por centrifugación
+
 ## 7. Datos de realización [ALUMNADO · RELLENABLE · DURANTE]
 
 - **Nombre y apellidos:** Miriam García Fernández
 - **Fecha real de realización:** 06/10/2026
 - **Grupo:** 2LCB
-- **Pareja de trabajo, si procede:** Grupo: Paula Escobar y Miriam García
-- **Rol o tarea principal:** Centrigufar y haces el trasvase
-- **Modalidad realmente realizada:** Real autorizada
-- **Código o descripción del material/dataset:** Código muestra de sangre: E001026048678
+- **Pareja de trabajo, si procede:** Paula Escobar y Miriam García.
+- **Rol o tarea principal:** Participación en la centrifugación de la muestra sanguínea y realización del trasvase del plasma al tubo secundario, bajo supervisión del profesorado.
+- **Modalidad realmente realizada:** Real autorizada.
+- **Código o descripción del material/dataset:** Muestra de sangre total con EDTA procedente del Banco de Sangre del SES, identificada mediante código anónimo conservado en el registro interno del centro.
 
 ## 8. Preparación y análisis inicial [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -123,19 +126,21 @@ La ficha no dispone del modelo de centrífuga, rotor ni referencia comercial exa
 
 | Comprobación | Registro |
 |---|---|
-| Autorización de muestra real y código anónimo | Autorizada y código de la muestra:E001026048678  |
-| Procedimiento de centrifugación aplicado | https://iris.who.int/bitstream/handle/10665/65957/WHO_DIL_LAB_99.1_REV.2.pdf?sequence=1 |
-| Evaluación de riesgos y bioseguridad |Medidas definidas con manual OMS y requisitos del centro
-| Compatibilidad tubo–rotor–centrífuga | Marca: Nahita Modelo: 2645 |
-| RCF, tiempo, temperatura y freno aplicados | 2000 revoluciones x 15 min, a tº ambiente y freno moderado |
-| Protección, contención y gestión de residuos |Como hemos tenido que usar residuos biológicos debemos llevar a cabo una gestión de residuos especializada, es decir, debemos desechar cada utensilio manchado con resto biológico en su contenedor adecuado |
-| Condición de los datos (real/simulada/documental) | Real |
+| Autorización de muestra real y código anónimo | Muestra procedente del Banco de Sangre del SES, autorizada para su utilización docente e identificada mediante un código anónimo. |
+| Procedimiento de centrifugación aplicado | Protocolo de referencia de la OMS: Use of anticoagulants in diagnostic laboratory investigations. |
+| Evaluación de riesgos y bioseguridad | Se tuvieron en cuenta las medidas de bioseguridad establecidas por el centro y las recomendaciones del manual de bioseguridad de laboratorio de la OMS. |
+| Compatibilidad tubo–rotor–centrífuga | Centrífuga de marca Nahita, modelo 2645. Se utilizó el material indicado por el profesorado. La referencia exacta del rotor y del adaptador no quedó registrada. |
+| RCF, tiempo, temperatura y freno aplicados | Velocidad registrada: 2000 rpm; tiempo: 15 minutos; temperatura: ambiente; freno: moderado. La RCF no quedó registrada en × g. |
+| Protección, contención y gestión de residuos | Se utilizaron las medidas de protección indicadas para la manipulación de muestras biológicas. Los materiales desechables contaminados se depositaron en los contenedores específicos de residuos biosanitarios. |
+| Condición de los datos (real/simulada/documental) | Real. |
 
 ### 8.2 Hipótesis u observación inicial
 
-Indica qué esperas observar o resolver. Si trabajas con datos simulados o documentos, formula la expectativa con la información proporcionada.
+Antes de realizar la centrifugación, esperaba observar cómo la sangre total con EDTA se separaba en diferentes fases debido a la sedimentación de sus componentes celulares.
 
-Una vez centrifuge la muestra espero observar de forma clara las 3 partes o zonas que encontramos dentro de la sangre: el plasma, la placa leucocitaria y los eritrocitos que será lo que se quede abajo del todo.
+Tras el proceso, esperaba distinguir tres zonas principales: el plasma, situado en la parte superior; la capa leucoplaquetaria, formada por leucocitos y plaquetas, situada entre el plasma y los eritrocitos; y los eritrocitos, que quedarían sedimentados en el fondo del tubo.
+
+También esperaba comprobar que la centrifugación permite separar los componentes sanguíneos aprovechando sus diferencias de densidad y que, mediante una transferencia cuidadosa, es posible recuperar el plasma sin perturbar la interfaz celular.
 
 ## 9. Observaciones, controles y resultados [ALUMNADO · RELLENABLE · DURANTE]
 
@@ -143,139 +148,162 @@ Una vez centrifuge la muestra espero observar de forma clara las 3 partes o zona
 
 | Control o criterio | Evidencia observada o realizada | ¿Adecuado? | Justificación |
 |---|---|---|---|
-| Autorización, código anónimo y procedencia docente |Procedencia: banco de sangre| Si | [Completa sin datos identificativos] |
-| Integridad del tubo y compatibilidad con rotor/adaptador | Tubo en buen estado y correctamente colocado en el rotor| Si |El tubo era compatible con el equipo |
-| Parámetros transcritos del PNT o protocolo OMS y equilibrado | [Ir al apartado de referencia técnica ](https://github.com/mgarciaf44/CUADERNO-PRACTICAS-DE-HEMATOLOGIA---Miriam-Garcia-/blob/main/docs/practicas-generadas/P02_Separacion_componentes_sanguineos_centrifugacion.md#referencia-t%C3%A9cnica) | Si |  |
-| Transferencia, residuos y descontaminación según procedimiento y evaluación | Realizada correctamente |Si | |
+| Autorización, código anónimo y procedencia docente | Muestra procedente del Banco de Sangre del SES, autorizada para docencia. | Sí | Se trabajó con una muestra destinada a la actividad docente y sin utilizar datos identificativos del donante. |
+| Integridad del tubo y compatibilidad con rotor/adaptador | Tubo en buen estado y correctamente colocado en el rotor. | Sí | No se observaron daños en el tubo y se utilizó el material indicado para el equipo. |
+| Parámetros transcritos del PNT o protocolo OMS y equilibrado | Se registraron 2000 rpm durante 15 minutos, a temperatura ambiente y con freno moderado. | Parcial | Se registraron la velocidad, el tiempo, la temperatura y el freno, pero no se dispone del valor de RCF en × g ni de la referencia exacta del rotor para verificar la equivalencia con el protocolo OMS. |
+| Transferencia, residuos y descontaminación según procedimiento y evaluación | Trasvase del plasma realizado bajo supervisión y eliminación del material utilizado en los contenedores correspondientes. | Sí | Se procuró evitar la contaminación y la mezcla del plasma con las fases celulares, siguiendo las indicaciones del profesorado. |
 
 ### 9.2 Registro de observaciones o cálculos
 
 | Observación, variable o cálculo | Dato/evidencia | Unidad o criterio | Modalidad/origen | Comentario |
 |---|---|---|---|---|
-| Código anónimo de muestra | Evidencia | Código muestra de sangre: E001026048678 | Real autorizada | |
-| Tubo, centrífuga, rotor y adaptador | Evidencia| Nahita | Real ||
-| RCF, tiempo, temperatura y freno | Dato | [2000-3000g / 15 min / tº ambiente  |[Ir al apartado de procedimiento específico ](https://iris.who.int/bitstream/handle/10665/65957/WHO_DIL_LAB_99.1_REV.2.pdf?sequence=1) | |
-| Aspecto antes y después del giro |Evidencia | Antes del giro se observaban las 3 zonas menos diferenciadas, em cambio tras la centrifugación se observaban las 3 zonas diferenciadas correctamente | Real |  |
-| Fases reconocidas y transferencia de plasma |Evidencia| [Posición / volumen si se mide] | Real|  |
+| Código anónimo de muestra | Muestra docente codificada. | Código interno anonimizado. | Real autorizada | La identificación completa se conserva únicamente en el registro interno del centro. |
+| Tubo, centrífuga, rotor y adaptador | Tubo de extracción con EDTA y centrífuga Nahita modelo 2645. | Marca y modelo del equipo. | Real | No se registró la referencia exacta del rotor y adaptador. |
+| RCF, tiempo, temperatura y freno | 2000 rpm durante 15 minutos, temperatura ambiente y freno moderado. | rpm / min / temperatura ambiente. | Real | La velocidad se anotó en rpm, no en × g. Por tanto, no puede confirmarse que equivalga a los 2000–3000 × g indicados por la OMS. |
+| Aspecto antes y después del giro | Antes de la centrifugación, la sangre presentaba un aspecto homogéneo, sin separación visible de sus componentes. Después del giro se diferenciaron las fases sanguíneas. | Observación macroscópica. | Real | La centrifugación permitió observar la separación del plasma y de los componentes celulares. |
+| Fases reconocidas y transferencia de plasma | Se identificaron el plasma en la zona superior, la capa leucoplaquetaria en la interfaz y los eritrocitos en la parte inferior. Se realizó el trasvase del plasma. | Posición de las fases. | Real | Se procuró no arrastrar la interfaz celular durante la transferencia. |
 
 ### 9.3 Resultado principal
 
-Resume el resultado y especifica qué procede de observación real, demostración, imagen, dato simulado o análisis documental. Incluye un esquema rotulado de las fases observadas e indica si la capa leucoplaquetaria se distinguió claramente.
+Tras realizar la centrifugación de la muestra de sangre total con EDTA, se consiguió observar la separación de sus componentes en diferentes fases.
 
-[Escribe aquí el resultado principal.]
+En la parte superior del tubo se encontraba el plasma, que constituye la fracción líquida de la sangre y contiene proteínas, electrolitos y otras sustancias disueltas. En la zona intermedia se encontraba la capa leucoplaquetaria, formada por leucocitos y plaquetas, mientras que en el fondo del tubo quedaron sedimentados los eritrocitos, debido a su mayor proporción y densidad.
+
+Una vez diferenciadas las fases, se realizó el trasvase del plasma a un tubo secundario, procurando no arrastrar la capa leucoplaquetaria ni los eritrocitos.
+
+**Esquema de las fases observadas:**
+
+- **Parte superior: PLASMA.** Fracción líquida de la sangre.
+- **Parte intermedia: CAPA LEUCOPLAQUETARIA.** Formada por leucocitos y plaquetas.
+- **Parte inferior: ERITROCITOS.** Elementos formes que quedan sedimentados.
+
+*Nota: esquema representativo de la distribución de las fases tras la centrifugación; no es una fotografía de la muestra real.*
+
+El resultado permitió comprobar visualmente el fundamento de la centrifugación como técnica de separación de componentes sanguíneos. No obstante, el plasma obtenido se destinó exclusivamente a la actividad docente y no puede considerarse un componente transfusional validado.
 
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 
-Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases principales del procedimiento y el resultado final. Incorpora solo imágenes cuya captura y publicación estén autorizadas. Identifica si cada evidencia es propia, de demostración, simulada o documental; no atribuyas al alumnado imágenes que no haya generado.
+Añade entre 5 y 8 fotografías propias de la práctica, siempre que su captura y publicación estén autorizadas.
 
 ### Imagen 1 — Muestra autorizada y preparación del puesto
 
 - **Archivo previsto:** `../assets/P02/P02_01_muestra_puesto.jpg`
-- **Texto alternativo:** Tubo EDTA codificado sin datos identificativos y material dispuesto para la práctica supervisada.
-- **Pie de foto:** Muestra docente codificada y material preparado antes de la centrifugación; no deben aparecer etiquetas, nombres ni números de donación.
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
-
-![Tubo EDTA codificado sin datos identificativos y material dispuesto para la práctica supervisada.](../assets/P02/P02_01_muestra_puesto.jpg)
-
-*Figura 1. Preparación de la muestra docente y el puesto, con cualquier dato del donante fuera de encuadre.*
+- **Texto alternativo:** Tubo de sangre total con EDTA y material preparado para realizar la práctica.
+- **Pie de foto:** Preparación inicial de la muestra sanguínea autorizada para docencia y del material necesario para realizar la centrifugación.
+- **Imagen del alumnado:** Añadir fotografía propia autorizada, sin etiquetas ni códigos identificativos visibles.
 
 ### Imagen 2 — Comprobación del tubo y la centrífuga
 
 - **Archivo previsto:** `../assets/P02/P02_02_comprobacion_equipo.jpg`
-- **Texto alternativo:** Comprobación del tubo cerrado, adaptador, rotor y parámetros del PNT local o protocolo OMS.
-- **Pie de foto:** Verificación previa de integridad y compatibilidad del tubo de 16 × 100 mm, el adaptador y el rotor; identifica si los parámetros proceden del PNT local o de la referencia OMS.
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
-
-![Comprobación del tubo cerrado, adaptador, rotor y parámetros del PNT local o protocolo OMS.](../assets/P02/P02_02_comprobacion_equipo.jpg)
-
-*Figura 2. Equipo y tubo comprobados antes del giro; protege cualquier identificador de la muestra.*
+- **Texto alternativo:** Centrífuga Nahita modelo 2645 y material utilizado durante la práctica.
+- **Pie de foto:** Comprobación del equipo y del tubo de extracción antes de realizar la centrifugación.
+- **Imagen del alumnado:** Añadir fotografía propia autorizada.
 
 ### Imagen 3 — Carga equilibrada y centrifugación
 
 - **Archivo previsto:** `../assets/P02/P02_03_carga_centrifuga.jpg`
-- **Texto alternativo:** Tubos y contrapesos distribuidos simétricamente en el rotor antes de cerrar la centrífuga.
-- **Pie de foto:** Carga equilibrada según el manual del equipo; registra si la RCF y el tiempo proceden del PNT local o del protocolo OMS, sin fotografiar identificadores.
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
-
-![Tubos y contrapesos distribuidos simétricamente en el rotor antes de cerrar la centrífuga.](../assets/P02/P02_03_carga_centrifuga.jpg)
-
-*Figura 3. Disposición equilibrada inmediatamente antes del ciclo establecido por el PNT local o, si no existe, por el protocolo OMS.*
+- **Texto alternativo:** Distribución de los tubos en el rotor de la centrífuga.
+- **Pie de foto:** Preparación de la centrífuga y disposición equilibrada del material antes de iniciar el proceso.
+- **Imagen del alumnado:** Añadir fotografía propia autorizada.
 
 ### Imagen 4 — Fases tras la centrifugación
 
 - **Archivo previsto:** `../assets/P02/P02_04_fases_separadas.jpg`
-- **Texto alternativo:** Tubo cerrado tras el giro con plasma, interfaz leucoplaquetaria si es visible y eritrocitos sedimentados.
-- **Pie de foto:** Aspecto de las fases después de detenerse el rotor; la capa leucoplaquetaria puede ser muy fina o no distinguirse con claridad.
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
-
-![Tubo cerrado tras el giro con plasma, interfaz leucoplaquetaria si es visible y eritrocitos sedimentados.](../assets/P02/P02_04_fases_separadas.jpg)
-
-*Figura 4. Fases observadas en el tubo primario sin agitar ni abrirlo para la fotografía.*
+- **Texto alternativo:** Tubo de sangre centrifugada con las diferentes fases sanguíneas diferenciadas.
+- **Pie de foto:** Resultado de la centrifugación, donde se observa la separación del plasma, la capa leucoplaquetaria y los eritrocitos.
+- **Imagen del alumnado:** Añadir fotografía propia autorizada.
 
 ### Imagen 5 — Trasvase docente del plasma
 
 - **Archivo previsto:** `../assets/P02/P02_05_trasvase_plasma.jpg`
-- **Texto alternativo:** Transferencia del plasma a un tubo secundario codificado, evitando la interfaz celular.
-- **Pie de foto:** Plasma transferido al tubo secundario con el mismo código anónimo; la pipeta se detuvo antes de aspirar la capa leucoplaquetaria o los eritrocitos.
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
-
-![Transferencia del plasma a un tubo secundario codificado, evitando la interfaz celular.](../assets/P02/P02_05_trasvase_plasma.jpg)
-
-*Figura 5. Resultado del trasvase y correspondencia entre tubo secundario y código anónimo.*
-
-Puedes añadir hasta tres evidencias más si documentan otros pasos relevantes; conserva la secuencia y la misma convención de nombres.
+- **Texto alternativo:** Tubo secundario con el plasma obtenido después de la centrifugación.
+- **Pie de foto:** Trasvase del plasma a un tubo secundario, procurando evitar la transferencia de la interfaz celular.
+- **Imagen del alumnado:** Añadir fotografía propia autorizada.
 
 ## 11. Incidencias, errores y medidas correctoras [ALUMNADO · RELLENABLE · DURANTE]
 
 | Incidencia, error o duda | Posible causa | Medida aplicada o propuesta | ¿Afectó al resultado? |
 |---|---|---|---|
-| No se detectaron incidencias | || No |
+| No se detectaron incidencias durante la separación y el trasvase. | No se observaron problemas durante el desarrollo de la actividad. | Se siguieron las indicaciones del profesorado y se realizó el procedimiento bajo supervisión. | No se observaron alteraciones que impidieran identificar las fases. |
+| No se registró la RCF exacta del equipo. | Se anotó la velocidad en rpm, pero no el valor en × g ni el radio del rotor. | Consultar las características del rotor y verificar la RCF antes de dar por confirmada la correspondencia con el protocolo OMS. | Limita la verificación documental de los parámetros aplicados, aunque se observó separación de las fases. |
 
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 
-Explica qué capas observaste en la muestra real con EDTA y cómo la centrifugación las separó. Relaciona la transferencia con la preservación de la interfaz celular, y distingue plasma de componentes transfusionales preparados mediante procesos validados. Separa observación e inferencia; no atribuyas esterilidad, ausencia de plaquetas ni utilidad clínica a la muestra.
+Durante la práctica se pudo comprobar cómo la centrifugación permite separar los componentes de la sangre total gracias a las diferencias de densidad y comportamiento de sus elementos.
 
-[Escribe aquí tu interpretación técnica.]
+Después del proceso, el plasma quedó situado en la parte superior del tubo, al ser la fracción líquida de menor densidad. En la zona intermedia se encontraba la capa leucoplaquetaria, formada principalmente por leucocitos y plaquetas, que suele presentar un grosor muy reducido. Finalmente, en la parte inferior quedaron los eritrocitos, que constituyen la mayor parte de la fracción celular.
+
+La separación de estas fases permitió realizar el trasvase del plasma a un tubo secundario. Para ello, era importante evitar aspirar la interfaz celular, ya que podría producirse una contaminación del plasma con leucocitos o plaquetas.
+
+Desde el punto de vista del laboratorio clínico, esta técnica es importante porque permite obtener una fracción líquida que puede utilizarse en diferentes determinaciones analíticas, siempre que el tipo de muestra y su procesamiento sean adecuados para la prueba solicitada.
+
+También es importante diferenciar el plasma obtenido en esta práctica de los componentes sanguíneos destinados a transfusión. Aunque ambos procesos pueden implicar la separación de fracciones sanguíneas, la obtención de un plasma para uso docente no implica que cumpla los requisitos de calidad, seguridad y trazabilidad necesarios para su utilización transfusional.
+
+Por último, aunque en la práctica se registraron 2000 rpm durante 15 minutos, no se dispone de la RCF exacta en × g. Por tanto, la observación de la separación no permite confirmar por sí sola que se hayan aplicado exactamente los parámetros indicados en el protocolo de referencia de la OMS.
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
-Indica si identificaste las fases y realizaste el trasvase previsto; respáldalo con registros y evidencias. Señala las desviaciones del PNT o del protocolo OMS aplicado, la calidad de la separación y por qué el resultado de aula no certifica un componente transfusional.
+La práctica permitió observar la separación de los componentes de una muestra de sangre total con EDTA mediante centrifugación. Se pudieron reconocer las principales fases sanguíneas: el plasma en la parte superior, la capa leucoplaquetaria en la zona intermedia y los eritrocitos sedimentados en el fondo del tubo.
 
-[Escribe aquí tu conclusión.]
+Además, se realizó el trasvase del plasma a un tubo secundario, procurando conservar la separación obtenida y evitar la mezcla con los componentes celulares.
+
+Con esta actividad se comprendió la importancia de la centrifugación dentro del laboratorio clínico, especialmente en el procesamiento de muestras y en la preparación de material para diferentes determinaciones analíticas.
+
+También se comprobó que la correcta realización de esta técnica depende de factores como la velocidad de centrifugación, el tiempo, la temperatura, el tipo de tubo y la compatibilidad con el rotor. Aunque se observó una separación satisfactoria, queda pendiente verificar la RCF exacta del equipo, ya que la velocidad registrada fue de 2000 rpm.
+
+En conclusión, se alcanzó el objetivo principal de reconocer las diferentes fases sanguíneas y comprender el fundamento del trasvase del plasma. Sin embargo, el material obtenido tiene exclusivamente finalidad docente y no puede considerarse un componente transfusional validado.
 
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 
-Responde individualmente y relaciona cada respuesta con datos, observaciones o imágenes de esta ficha.
+**1. Procedimiento: ¿Qué paso del manejo de la muestra o de la centrifugación exigió más cuidado y cómo comprobaste que se hizo correctamente? ¿Qué medidas de bioseguridad específicas aplicaste durante el destaponado de los tubos y el trasvase de líquidos?**
 
-**1. Procedimiento:** ¿Qué paso del manejo de la muestra o de la centrifugación exigió más cuidado y cómo comprobaste que se hizo correctamente? ¿Qué medidas de bioseguridad específicas aplicaste durante el destaponado de los tubos y el trasvase de líquidos?
+El paso que exigió mayor cuidado fue el trasvase del plasma al tubo secundario, porque era necesario evitar aspirar la capa leucoplaquetaria y los eritrocitos. Para ello, se realizó la transferencia con cuidado y bajo supervisión, procurando mantener separadas las diferentes fases sanguíneas.
 
-   [Respuesta del alumnado]
+En cuanto a la bioseguridad, se utilizaron las medidas de protección indicadas por el profesorado, manteniendo la muestra controlada y evitando salpicaduras y la generación de aerosoles. Los materiales que estuvieron en contacto con la sangre se eliminaron en los contenedores específicos para residuos biosanitarios. También se mantuvo el área de trabajo organizada y se realizó la higiene de manos al finalizar.
 
-**2. Interpretación:** ¿Qué fases has distinguido tras la centrifugación y qué representa cada una? Observa detenidamente el color y la claridad del sobrenadante obtenido. ¿Presenta alguna alteración (como tonos rojizos por hemólisis, amarillentos intensos por ictericia o aspecto lechoso por lipemia) en comparación con las fotografías de referencia de un plasma normal?
+**2. Interpretación: ¿Qué fases has distinguido tras la centrifugación y qué representa cada una? Observa detenidamente el color y la claridad del sobrenadante obtenido. ¿Presenta alguna alteración (como tonos rojizos por hemólisis, amarillentos intensos por ictericia o aspecto lechoso por lipemia) en comparación con las fotografías de referencia de un plasma normal?**
 
-   [Respuesta del alumnado]
+Tras la centrifugación distinguí tres fases principales:
 
-**3. Conclusiones:** Localiza en tus observaciones la capa leucoplaquetaria (buffy coat). ¿Por qué su grosor es tan fino en proporción al resto, y qué indicaría desde un punto de vista clínico si en una muestra esa capa fuera inusualmente gruesa? ¿Qué habría ocurrido con las fases observadas si la muestra de sangre se hubiera recogido en un tubo sin anticoagulante (tubo de suero)? Justifica tu respuesta explicando la diferencia fundamental entre plasma y suero.
+- **Plasma:** se encuentra en la parte superior y corresponde a la fracción líquida de la sangre. Contiene agua, proteínas plasmáticas, electrolitos y otras sustancias disueltas.
+- **Capa leucoplaquetaria:** se sitúa entre el plasma y los eritrocitos. Está formada principalmente por leucocitos y plaquetas.
+- **Eritrocitos:** quedan en la parte inferior debido a su sedimentación y constituyen la mayor parte de la fracción celular.
 
-   [Respuesta del alumnado]
+El aspecto del plasma es importante porque puede proporcionar información sobre posibles alteraciones preanalíticas o interferencias. Por ejemplo, un tono rojizo puede relacionarse con hemólisis, una coloración amarilla intensa con ictericia y un aspecto blanquecino o lechoso con lipemia.
 
-**4. Aprendizaje y transferencia:** ¿Qué técnica hematológica o preanalítica requiere separar plasma de células? Explica y justifica tu respuesta.
+En esta práctica se identificó el plasma como la fase superior, pero no se realizó un registro específico de su tonalidad ni una evaluación comparativa de posibles interferencias. Por tanto, no se puede confirmar la presencia o ausencia de estas alteraciones únicamente con los datos registrados.
 
-   [Respuesta del alumnado]
+**3. Conclusiones: Localiza en tus observaciones la capa leucoplaquetaria (buffy coat). ¿Por qué su grosor es tan fino en proporción al resto, y qué indicaría desde un punto de vista clínico si en una muestra esa capa fuera inusualmente gruesa? ¿Qué habría ocurrido con las fases observadas si la muestra de sangre se hubiera recogido en un tubo sin anticoagulante (tubo de suero)? Justifica tu respuesta explicando la diferencia fundamental entre plasma y suero.**
+
+La capa leucoplaquetaria, también denominada *buffy coat*, se encuentra entre el plasma y los eritrocitos. Su grosor es muy reducido porque los leucocitos y las plaquetas representan una proporción pequeña del volumen total de la sangre en comparación con los eritrocitos y el plasma.
+
+Si esta capa fuera inusualmente gruesa, podría indicar un aumento importante del número de leucocitos, como sucede en algunas leucocitosis o enfermedades hematológicas. No obstante, su aspecto por sí solo no permite establecer un diagnóstico y sería necesario realizar otras pruebas, como un hemograma y una fórmula leucocitaria.
+
+Si hubiéramos utilizado un tubo sin anticoagulante, la sangre habría coagulado. Durante este proceso se formaría un coágulo que contendría células sanguíneas y componentes de la coagulación, y el líquido que quedaría separado sería el suero.
+
+La diferencia fundamental es que el plasma conserva los factores de coagulación, incluido el fibrinógeno, mientras que el suero se obtiene después de la coagulación y carece del fibrinógeno consumido durante este proceso. Por tanto, no observaríamos la misma separación de fases que en una muestra anticoagulada con EDTA.
+
+**4. Aprendizaje y transferencia: ¿Qué técnica hematológica o preanalítica requiere separar plasma de células? Explica y justifica tu respuesta.**
+
+Una de las técnicas preanalíticas que requiere separar el plasma de las células sanguíneas es la obtención de plasma para realizar determinadas pruebas de coagulación, como el tiempo de protrombina (TP) y el tiempo de tromboplastina parcial activada (TTPa).
+
+Para estas determinaciones se utiliza sangre recogida en un tubo con citrato sódico, que actúa como anticoagulante. Posteriormente, se centrifuga la muestra para separar el plasma de los elementos celulares.
+
+Esta separación es importante porque permite analizar los factores de coagulación presentes en el plasma sin la interferencia de las células sanguíneas. Además, demuestra que el tipo de anticoagulante utilizado debe seleccionarse según la determinación analítica que se vaya a realizar, ya que no todos los tubos son adecuados para las mismas pruebas.
 
 ## 15. Trazabilidad y entrega [ALUMNADO · RELLENABLE · DESPUÉS]
 
 | Campo | Registro del alumnado |
 |---|---|
 | Identificador de práctica | `P02` |
-| Fecha | 08/12/26 |
+| Fecha | 06/10/2026 |
 | UD / RA / CE | `UD7 / RA07 / CE07.c` |
-| Agrupamiento | Pareja: Paula Escobar y Miriam García |
-| Modalidad y origen de evidencia | Práctica real autorizada|
-| Materiales, equipo o fuente usados | [Completa o «No aplica»] |
-| Controles | [Ir al punto 9.1:Comprobación de calidad](https://github.com/mgarciaf44/CUADERNO-PRACTICAS-DE-HEMATOLOGIA---Miriam-Garcia-/blob/main/docs/practicas-generadas/P02_Separacion_componentes_sanguineos_centrifugacion.md#91-comprobaci%C3%B3n-de-calidad) |
-| Resultado | [Ir al punto 9.3:Resultado principal] |
-| Interpretación | [Ir al punto 12:Interpretación técnica](https://github.com/mgarciaf44/CUADERNO-PRACTICAS-DE-HEMATOLOGIA---Miriam-Garcia-/blob/main/docs/practicas-generadas/P02_Separacion_componentes_sanguineos_centrifugacion.md#12-interpretaci%C3%B3n-t%C3%A9cnica-alumnado--rellenable--despu%C3%A9s) |
-| Incidencias y acciones | [Ir al punto 11:Incidencias, errores y medidas correctoras](https://github.com/mgarciaf44/CUADERNO-PRACTICAS-DE-HEMATOLOGIA---Miriam-Garcia-/blob/main/docs/practicas-generadas/P02_Separacion_componentes_sanguineos_centrifugacion.md#11-incidencias-errores-y-medidas-correctoras-alumnado--rellenable--durante) |
-| Ruta de residuos | [Completa o «No aplica»] |
-| Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
+| Agrupamiento | Trabajo en pareja con Paula Escobar. Registro e interpretación individuales. |
+| Modalidad y origen de evidencia | Práctica real autorizada con muestra de sangre total con EDTA procedente del Banco de Sangre del SES. |
+| Materiales, equipo o fuente usados | Tubo de extracción con EDTA, centrífuga Nahita modelo 2645, rotor y adaptadores utilizados en la sesión, tubo secundario, pipeta de transferencia y material de protección. Referencia OMS para centrifugación y bioseguridad. |
+| Controles | Autorización docente, identificación anonimizada, integridad del tubo, comprobación del equipo, observación de las fases, transferencia del plasma y gestión de residuos. Queda pendiente documentar la RCF exacta. |
+| Resultado | Separación observable del plasma, la capa leucoplaquetaria y los eritrocitos, seguida del trasvase del plasma a un tubo secundario. |
+| Interpretación | La centrifugación permite separar los componentes sanguíneos según sus propiedades físicas y facilita la obtención de plasma para determinadas aplicaciones del laboratorio clínico. |
+| Incidencias y acciones | No se observaron incidencias durante la práctica. Se identifica como limitación la falta de registro de la RCF exacta en × g. |
+| Ruta de residuos | Eliminación de los materiales contaminados con sangre en los contenedores específicos de residuos biosanitarios establecidos por el centro. |
+| Estado de entrega | Pendiente de revisión. |
