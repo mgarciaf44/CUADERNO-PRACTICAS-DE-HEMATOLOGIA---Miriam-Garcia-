@@ -153,8 +153,9 @@ Registra visualmente las operaciones realizadas con **8 evidencias** que cubren 
 
 - **Archivo previsto:** `../assets/P08/P08_01_preparacion.jpg`
 - **Texto alternativo:** Materiales preparados para realizar el recuento manual de hematíes.
-- **Pie de foto:** [Describe los materiales y la muestra codificada; indica procedencia y modalidad, sin fotografiar etiquetas identificativas.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:**  Material utilizado durante la práctica, incluyendo la cámara Improved Neubauer, el cubreobjetos específico, las micropipetas, los tubos y el microscopio óptico.
+
+- **Imagen del alumnado:**
 
 ![Materiales preparados para realizar el recuento manual de hematíes.](../assets/P08/P08_01_preparacion.jpg)
 
@@ -162,7 +163,8 @@ Registra visualmente las operaciones realizadas con **8 evidencias** que cubren 
 
 - **Archivo previsto:** `../assets/P08/P08_02_dilucion.jpg`
 - **Texto alternativo:** Preparación de 0,5 mL de sangre diluida para el recuento de hematíes.
-- **Pie de foto:** [Indica si se preparó dilución 1:200 o 1:100, el diluyente y la modalidad/origen de la muestra; no muestres datos identificativos.]
+- **Pie de foto:** Preparación de la dilución de la muestra a 1:100 de sangre capilar propia utilizando el diluyente y la proporción establecidos durante la práctica.
+
 - **Imagen del alumnado:** Cuadrante superior izquiero en el microscopio (inferior derecho en la cámara)
 ![Preparación de la dilución de sangre para el recuento de hematíes.](../assets/P08/P08_02_dilucion.jpg)
 
@@ -170,7 +172,7 @@ Registra visualmente las operaciones realizadas con **8 evidencias** que cubren 
 
 - **Archivo previsto:** `../assets/P08/P08_03_carga_camara.jpg`
 - **Texto alternativo:** Carga por capilaridad de la cámara Improved Neubauer con la dilución preparada.
-- **Pie de foto:** [Documenta la carga y señala si se observan burbujas, rebose o llenado irregular; indica la modalidad y el origen de la imagen.]
+- **Pie de foto:** Llenada de la cámara y se realiza correctamente, no se observan burbujas ni nada raro
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
 
 ![Carga por capilaridad de la cámara Improved Neubauer.](../assets/P08/P08_03_carga_camara.jpg)
@@ -179,8 +181,9 @@ Registra visualmente las operaciones realizadas con **8 evidencias** que cubren 
 
 - **Archivo previsto:** `../assets/P08/P08_04_cuadrante_1.jpg`
 - **Texto alternativo:** Microfotografía individual del cuadrante eritrocitario 1 en el lado seleccionado de la cámara.
-- **Pie de foto:** [Registra cuadrante 1 y confirma que corresponde al mismo lado de la cámara que las imágenes 5–8; indica modalidad, aumento si se conoce y limitaciones de enfoque o distribución.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Observación microscópica del primer cuadrado mediano seleccionado para el recuento, correspondiente al mismo lado de la cámara que las imágenes siguientes.
+
+- **Imagen del alumnado:** 
 
 ![Cuadrante eritrocitario 1 en el lado seleccionado de la cámara.](../assets/P08/P08_04_cuadrante_1.jpg)
 
@@ -188,8 +191,9 @@ Registra visualmente las operaciones realizadas con **8 evidencias** que cubren 
 
 - **Archivo previsto:** `../assets/P08/P08_05_cuadrante_2.jpg`
 - **Texto alternativo:** Microfotografía individual del cuadrante eritrocitario 2 en el lado seleccionado de la cámara.
-- **Pie de foto:** [Registra cuadrante 2, confirma el mismo lado de cámara de la imagen 4, modalidad, aumento si se conoce y limitaciones de enfoque o distribución.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Observación microscópica del segundo cuadrado mediano utilizado para el recuento de hematíes.
+
+- **Imagen del alumnado:** 
 
 ![Cuadrante eritrocitario 2 en el lado seleccionado de la cámara.](../assets/P08/P08_05_cuadrante_2.jpg)
 
@@ -197,8 +201,8 @@ Registra visualmente las operaciones realizadas con **8 evidencias** que cubren 
 
 - **Archivo previsto:** `../assets/P08/P08_06_cuadrante_3.jpg`
 - **Texto alternativo:** Microfotografía individual del cuadrante eritrocitario 3 en el lado seleccionado de la cámara.
-- **Pie de foto:** [Registra cuadrante 3, confirma el mismo lado de cámara de la imagen 4, modalidad, aumento si se conoce y limitaciones de enfoque o distribución.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Observación microscópica del tercer cuadrado mediano utilizado para el recuento de hematíes.
+- **Imagen del alumnado:** 
 
 ![Cuadrante eritrocitario 3 en el lado seleccionado de la cámara.](../assets/P08/P08_06_cuadrante_3.jpg)
 
@@ -206,8 +210,8 @@ Registra visualmente las operaciones realizadas con **8 evidencias** que cubren 
 
 - **Archivo previsto:** `../assets/P08/P08_07_cuadrante_4.jpg`
 - **Texto alternativo:** Microfotografía individual del cuadrante eritrocitario 4 en el lado seleccionado de la cámara.
-- **Pie de foto:** [Registra cuadrante 4, confirma el mismo lado de cámara de la imagen 4, modalidad, aumento si se conoce y limitaciones de enfoque o distribución.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** Observación microscópica del cuarto cuadrado mediano utilizado para el recuento de hematíes.
+- **Imagen del alumnado:** 
 
 ![Cuadrante eritrocitario 4 en el lado seleccionado de la cámara.](../assets/P08/P08_07_cuadrante_4.jpg)
 
@@ -215,9 +219,8 @@ Registra visualmente las operaciones realizadas con **8 evidencias** que cubren 
 
 - **Archivo previsto:** `../assets/P08/P08_08_cuadrante_5.jpg`
 - **Texto alternativo:** Microfotografía individual del cuadrante eritrocitario 5 en el lado seleccionado de la cámara.
-- **Pie de foto:** [Registra cuadrante 5, confirma el mismo lado de cámara de la imagen 4, modalidad, aumento si se conoce y limitaciones de enfoque o distribución.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
-
+- **Pie de foto:** Observación microscópica del quinto cuadrado mediano, situado en la zona central de la retícula, utilizado para completar el recuento.
+- **Imagen del alumnado:** 
 ![Cuadrante eritrocitario 5 en el lado seleccionado de la cámara.](../assets/P08/P08_08_cuadrante_5.jpg)
 
 ## 11. Incidencias, errores y medidas correctoras [ALUMNADO · RELLENABLE · DURANTE]
