@@ -283,9 +283,13 @@ A partir de la preparación observada, indica qué células o estructuras celula
 
 | Célula o estructura | Color observado | Explicación de la afinidad tintorial |
 |---|---|---|
-| [Completa] | [Completa] | [Completa] |
-
-[Continúa la tabla si es necesario.]
+|Eritrocitos | Rosado o rojo claro |La eosina Y, que es un colorante ácido, se une a componentes básicos como la hemoglobina, proporcionando su tonalidad rosada.  |
+|Núcleo de los leucocitos|Violeta o púrpura|Los colorantes básicos, como el azul de metileno y sus derivados azures, se unen a los ácidos nucleicos (ADN), dando una coloración violeta o púrpura.|
+|Citoplasma de los linfocitos|Azul claro |Presenta afinidad por los colorantes básicos debido a la presencia de ARN y otros componentes ácidos del citoplasma.|
+|Citoplasma de los monocitos|Azul grisáceo|Los colorantes básicos tiñen los componentes ácidos del citoplasma, proporcionando una tonalidad azulada o grisácea|
+|Gránulos de los neutrófilos|Lila o rosado violáceo|La combinación de eosina y colorantes básicos produce tonalidades suaves que permiten diferenciar sus gránulos.|
+|Plaquetas|Violeta o púrpura|Sus componentes celulares presentan afinidad por los colorantes básicos, permitiendo observar su aspecto granular.|
+Los eosinófilos y los basófilos no los he localizado
 
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 
