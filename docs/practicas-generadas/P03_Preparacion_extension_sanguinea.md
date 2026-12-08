@@ -257,7 +257,7 @@ Aunque la extensión se realizó correctamente, intentaría mantener el mismo co
 | Materiales, equipo o fuente usados | Sangre capilar propia, capilar heparinizado, lanceta de seguridad, portaobjetos, extensor y material de protección|
 | Controles | Identificación del portaobjetos y valoración de la distribución, grosor, homogeneidad y borde de pluma de la extensión.|
 | Resultado | [Ir al apartado 9.1](https://github.com/mgarciaf44/CUADERNO-PRACTICAS-DE-HEMATOLOGIA---Miriam-Garcia-/blob/main/docs/practicas-generadas/P03_Preparacion_extension_sanguinea.md#91-registro-de-observaciones-y-c%C3%A1lculos)|
-| Interpretación | [Ir al apartado 12]() |
+| Interpretación | [Ir al apartado 12](https://github.com/mgarciaf44/CUADERNO-PRACTICAS-DE-HEMATOLOGIA---Miriam-Garcia-/blob/main/docs/practicas-generadas/P03_Preparacion_extension_sanguinea.md#12-interpretaci%C3%B3n-t%C3%A9cnica-alumnado--rellenable--despu%C3%A9s) |
 | Incidencias y acciones | [Ir al apartado 11](https://github.com/mgarciaf44/CUADERNO-PRACTICAS-DE-HEMATOLOGIA---Miriam-Garcia-/blob/main/docs/practicas-generadas/P03_Preparacion_extension_sanguinea.md#11-incidencias-errores-y-medidas-correctoras-alumnado--rellenable--durante) |
 | Ruta de residuos |Eliminación de lancetas y material contaminado según el circuito de residuos establecido por el centro.|
 | Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
