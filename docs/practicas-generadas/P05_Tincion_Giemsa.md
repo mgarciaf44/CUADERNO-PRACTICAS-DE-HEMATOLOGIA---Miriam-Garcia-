@@ -308,6 +308,6 @@ Responde individualmente y relaciona cada respuesta con datos, observaciones o i
 | Controles | [Resume los controles aplicados y sus evidencias, si procede] |
 | Resultado | [Ir al punto 9.1:Registro de observaciones y cálculos](https://github.com/mgarciaf44/CUADERNO-PRACTICAS-DE-HEMATOLOGIA---Miriam-Garcia-/blob/main/docs/practicas-generadas/P05_Tincion_Giemsa.md#91-registro-de-observaciones-y-c%C3%A1lculos) |
 | Interpretación | [Ir al apartado 12]()|
-| Incidencias y acciones | [Ir al apartado 11]() |
+| Incidencias y acciones | [Ir al apartado 11](https://github.com/mgarciaf44/CUADERNO-PRACTICAS-DE-HEMATOLOGIA---Miriam-Garcia-/blob/main/docs/practicas-generadas/P05_Tincion_Giemsa.md#11-incidencias-errores-y-medidas-correctoras-alumnado--rellenable--durante) |
 | Ruta de residuos | [Completa o «No aplica»] |
 | Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
