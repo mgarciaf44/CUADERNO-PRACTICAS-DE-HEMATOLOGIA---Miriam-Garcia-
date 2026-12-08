@@ -224,12 +224,12 @@ Para reducir los riesgos durante la práctica utilizaría bata, guantes y protec
 | Identificador de práctica | `P07` |
 | Fecha | [dd/mm/aaaa] |
 | UD / RA / CE | `UD3 / RA01 / CE01.c, CE01.d, CE01.e, CE01.f` |
-| Agrupamiento | [Individual / pareja; especifica] |
-| Modalidad y origen de evidencia | [Completa] |
-| Materiales, equipo o fuente usados | [Completa o «No aplica»] |
-| Controles | [Resume los controles aplicados y sus evidencias, si procede] |
-| Resultado | [Resume o enlaza al apartado 9.1] |
-| Interpretación | [Resume o enlaza al apartado 12] |
-| Incidencias y acciones | [Resume o enlaza al apartado 11] |
-| Ruta de residuos | [Completa o «No aplica»] |
+| Agrupamiento |Grupo: Ariadna, Paula y Miriam |
+| Modalidad y origen de evidencia | Tinción real supervisada de un frotis sanguíneo preparado a partir de sangre capilar propia.|
+| Materiales, equipo o fuente usados | Sangre capilar, colorante de Wright, tampón, portaobjetos, extensor, puente de tinción, pipetas Pasteur, microscopio óptico y aceite de inmersión. |
+| Controles | Comprobación del estado del reactivo, identificación de la muestra, seguimiento de las indicaciones del fabricante y valoración de la calidad de la tinción |
+| Resultado | [Ir al apartado 9.1]()|
+| Interpretación | [Ir al apartado 12]() |
+| Incidencias y acciones | [Ir al apartado 11]() |
+| Ruta de residuos | Separación de residuos biológicos, químicos y punzocortantes según las normas del laboratorio |
 | Estado de entrega | [Borrador / pendiente de revisión / entregado / corregido] |
