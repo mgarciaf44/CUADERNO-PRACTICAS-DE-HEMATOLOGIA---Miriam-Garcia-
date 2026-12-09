@@ -190,7 +190,7 @@ Añade entre 5 y 8 fotografías propias de la práctica, siempre que su captura 
 - **Archivo previsto:** `../assets/P02/P02_01_muestra_puesto.jpg`
 - **Texto alternativo:** Tubo de sangre total con EDTA y material preparado para realizar la práctica.
 - **Pie de foto:** Preparación inicial de la muestra sanguínea autorizada para docencia y del material necesario para realizar la centrifugación.
-- **Imagen del alumnado:** Añadir fotografía propia autorizada, sin etiquetas ni códigos identificativos visibles.
+- **Imagen del alumnado:** Añadir fotografía propia autorizada, sin etiquetas ni códigos identificativos visibles.![Muestra_autorizada_y_preparación_del_puesto](../assets/P02/P02_01_Muestra_autorizada_y_preparación_del_puesto.jpg)
 
 ### Imagen 2 — Comprobación del tubo y la centrífuga
 
