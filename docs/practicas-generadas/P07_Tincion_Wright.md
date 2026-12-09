@@ -98,8 +98,8 @@ Enumera los recursos que vas a utilizar y los residuos previstos. Escribe «No a
 Registra los datos de tu actividad e indica si proceden de ejecución propia, demostración, simulación o material documental. Escribe «No aplica» en cálculos o equipos cuando corresponda; no inventes datos que no estén disponibles.
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | No aplica |
-| Configuración de equipos (si procede) | No se necesitó ninguna configuración de los equipos |
+| Cálculos (si procede) | 2ml de agua destiada y 2ml de tinción de wright para 4 portaobjetos |
+| Configuración de equipos (si procede) | No se necesitó ninguna configuración de los equipos, solo es necesario enfocar correctamente el microscopio |
 | Características del producto o resultado final | Se obtuvo una extensión sanguínea a partir de sangre capilar propia, posteriormente teñida mediante la técnica de Wright. La preparación permitió estudiar la morfología y diferenciación de los elementos formes de la sangre. |
 ## 10. Evidencias visuales [ALUMNADO · RELLENABLE · DURANTE Y DESPUÉS]
 Incluye las evidencias siguientes si su captura está autorizada. Indica si cada imagen es propia, demostrativa o de material docente. Las microfotografías deben proceder de la extensión observada o de material docente autorizado; no fotografíes etiquetas ni datos personales/clínicos. Incluye solo los elementos que se distingan; si no se observan, escribe «No aplica». Añade aumento o escala solo si se conocen.
