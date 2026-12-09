@@ -157,8 +157,9 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 - **Texto alternativo:** Documenta los materiales y la preparación inicial de la actividad asignada.
 - **Pie de foto:** [Describe lo que se observa en Preparación de extensión sanguínea, el momento, el origen/modalidad y qué conclusión limitada apoya.]
 - **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+![Materiales utilizados para la preparación de la extensión sanguínea](../../assets/P03/P03_01_preparacion.jpg)
 
-*Figura 1. ¿Qué materiales, fuente o condición se prepararon? Indica su procedencia y modalidad.*
+*Figura 1. Materiales empleados y preparación inicial de la práctica.*
 
 ### Imagen 2 — Portaobjetos correctamente rotulado
 
