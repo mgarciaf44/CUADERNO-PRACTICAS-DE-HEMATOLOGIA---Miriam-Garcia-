@@ -141,7 +141,7 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | Se realizó el recuento de hematíes en cinco cuadrados medianos del cuadrado central de la cámara. Cuadrado 1: 27 Cuadrado 2: 20 Cuadrado 3:23 Cuadrado 4: 24 Cuadrado 5:27 Total (N):  Dilución utilizada: 1:100. Se aplicó la fórmula correspondiente para calcular la concentración de hematíes por microlitro.
+| Cálculos (si procede) | Se realizó el recuento de hematíes en cinco cuadrados medianos del cuadrado central de la cámara. Cuadrado 1: 27 Cuadrado 2: 20 Cuadrado 3:23 Cuadrado 4: 24 Cuadrado 5:27 Total (N):  Dilución utilizada: 1:200. Se aplicó la fórmula correspondiente para calcular la concentración de hematíes por microlitro.
 | Configuración de equipos (si procede) | Se utilizó un microscopio óptico para observar la retícula de la cámara Improved Neubauer y realizar el recuento de hematíes. |
 | Características del producto o resultado final | Se realizó el recuento de los hematíes presentes en las cinco áreas establecidas del cuadrado central. La concentración final se obtuvo teniendo en cuenta el número de células contadas, la dilución utilizada y el volumen de la cámara. |
 
@@ -261,7 +261,7 @@ El paso más importante antes de comenzar la lectura microscópica es conseguir 
 
 **2. Interpretación:** Si hubieras cometido un error al preparar la dilución (por ejemplo, aspirar aire con la micropipeta o confundir el factor de dilución 1:100 con 1:200), ¿cómo habría afectado numéricamente al resultado final en hematíes/µL y hematíes/L?
 
-Un error al preparar la dilución puede modificar directamente el resultado final. Si se utiliza una dilución diferente de la que se introduce en la fórmula, el cálculo será incorrecto. Por ejemplo, aplicar el factor correspondiente a una dilución 1:200 cuando realmente se ha utilizado una 1:100 produciría un resultado erróneo. Por ello, es fundamental registrar correctamente la dilución y comprobar el factor antes de realizar el cálculo.
+Un error al preparar la dilución puede modificar directamente el resultado final. Si se utiliza una dilución diferente de la que se introduce en la fórmula, el cálculo será incorrecto. Por ejemplo, aplicar el factor correspondiente a una dilución 1:200 cuando realmente se ha utilizado una 1:200 produciría un resultado erróneo. Por ello, es fundamental registrar correctamente la dilución y comprobar el factor antes de realizar el cálculo.
 
 **3. Conclusiones:** ¿Qué limitaciones inherentes al método de recuento manual en cámara de Neubauer (volumen contado, fatiga visual, error estadístico de distribución u otros) condicionan la precisión de tu conclusión final?
 
