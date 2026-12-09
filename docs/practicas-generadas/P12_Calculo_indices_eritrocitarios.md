@@ -139,14 +139,14 @@ Completa **una sola** de las cuatro tablas. Los valores facilitados son ficticio
 ### Caso C
 | Abreviatura del parámetro | Nombre del parámetro | Definición | Fórmula de cálculo | Valor |
 |---|---|---|---|---|
-| RBC | Recuento total eritrocitario |  |  | 3,20 × 10¹²/L |
+| RBC | Recuento total eritrocitario | número de eritrocitos presentes por unidad de volumen  |  | 3,20 × 10¹²/L |
 | Hb | Hemoglobina | Cantidad de hemoglobina por unidad de volumen |  | 96 g/L |
-| Hct | Hematocrito |  |  | 29 % |
-| VCM | Volumen corpuscular medio |  |  |  |
+| Hct | Hematocrito | Porcentaje del volumen sanguíneo ocupado por los eritrocitos |  | 29 % |
+| VCM | Volumen corpuscular medio | Volumen medio de cada eritrocito |  |  |
 | HCM | Hemoglobina corpuscular media | Cantidad de hemoglobina presente en cada eritrocito |   |
-| CHCM | Concentración de hemoglobina corpuscular media |  |  |  |
-| DE_VCM | Desviación estándar de la distribución de volúmenes eritrocitarios |  |  | 11,5 fL |
-| RDW-CV | Amplitud de la distribución eritrocitaria |  |  |  |
+| CHCM | Concentración de hemoglobina corpuscular media | concentración media de hemoglobina en volumen de eritrocitos |  |  |
+| DE_VCM | Desviación estándar de la distribución de volúmenes eritrocitarios | Medida de la dispersión de los volúmenes de los eritrocitos respecto a su media |  | 11,5 fL |
+| RDW-CV | Amplitud de la distribución eritrocitaria | Coeficiente de variación que expresa la variabilidad del tamaño de los eritrocitos |  |  |
 ### Caso D
 | Abreviatura del parámetro | Nombre del parámetro | Definición | Fórmula de cálculo | Valor |
 |---|---|---|---|---|
