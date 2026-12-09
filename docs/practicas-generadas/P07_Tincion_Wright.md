@@ -114,7 +114,7 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 - **Texto alternativo:** Extensión sanguínea seca antes de aplicar la tinción de Wright.
 - **Pie de foto:** 
 - **Imagen del alumnado:** 
-(../assets/P07/P07_02_extension_previa.jpg)
+![Extensión sanguínea previa a la tinción](../assets/P07/P07_02_extension_previa.jpg)
 *Figura 2. Extensión sanguínea antes de la tinción; identifica su procedencia y modalidad.*
 ### Imagen 3 — Primera fase de tinción con Wright
 - **Archivo previsto:** `../assets/P07/P07_03_primera_fase.jpg`
