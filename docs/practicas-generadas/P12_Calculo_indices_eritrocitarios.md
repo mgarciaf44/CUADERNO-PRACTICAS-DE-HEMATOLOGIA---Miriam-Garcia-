@@ -166,10 +166,18 @@ La actividad es documental y no requiere fotografías de muestras, equipos ni pr
 |No se detectaron incidencias |  |  | No |
 ## 12. Interpretación técnica [ALUMNADO · RELLENABLE · DESPUÉS]
 Clasifica el caso elegido como microcítico, normocítico o macrocítico según el VCM; valora la concentración de Hb con la CHCM y la variación del tamaño con RDW-CV. Indica si Hb/Hct/RBC muestran anemia o eritrocitosis según los intervalos adultos facilitados por el docente o consultados en fuentes médicas rigurosas. Separa datos, cálculos e interpretación; no formules un diagnóstico.
-[Escribe aquí tu interpretación técnica.]
+
+Cálculos. VCM = 29 × 10 / 3,20 = 90,6 fL; HCM = 96 / 3,20 = 30,0 pg; CHCM = 96 / 0,29 = 331,0 g/L; RDW-CV = 11,5 / 90,6 × 100 = 12,7 %. RBC × VCM ≈ 29 %, coherente con el Hct.
+
+Interpretación. El VCM (80–100 fL) indica un caso normocítico, la CHCM (>300 g/L) una concentración de Hb normal (normocrómico) y el RDW-CV (dentro de 11,5–15,7 %) ausencia de anisocitosis relevante. Hb, Hct y RBC están por debajo de los intervalos adultos orientativos en ambos sexos (Hb ≈ 120–175 g/L, Hct ≈ 36–52 %, RBC ≈ 3,8–6,0 × 10¹²/L), lo que corresponde a anemia y no a eritrocitosis. El patrón es el de una anemia normocítica y normocrómica sin anisocitosis relevante, sin que esto constituya un diagnóstico: faltan sexo, edad, reticulocitos, frotis y pruebas etiológicas
 ## 13. Conclusión [ALUMNADO · RELLENABLE · DESPUÉS]
 ¿Has alcanzado el objetivo de calcular e interpretar el hemograma de serie roja del caso elegido? Justifica tu valoración a partir del patrón identificado, menciona patologías o causas que pueden cursar con él y explica por qué el hemograma aislado no permite establecer un diagnóstico.
-[Escribe aquí tu conclusión.]
+
+Sí, he alcanzado el objetivo: he calculado VCM (90,6 fL), HCM (30,0 pg), CHCM (331,0 g/L) y RDW-CV (12,7 %), he comprobado la coherencia con el Hct y he identificado una anemia normocítica y normocrómica sin anisocitosis relevante, con Hb, Hct y RBC por debajo de los intervalos adultos orientativos.
+
+Este patrón puede cursar con anemia de enfermedad crónica o inflamatoria, enfermedad renal crónica, pérdida hemática aguda, fases iniciales de déficit de hierro, déficits mixtos, hemólisis, hipoproliferación medular o hipotiroidismo.
+
+El hemograma aislado no permite diagnosticar porque los índices son promedios que no describen la morfología completa, porque un mismo patrón es compatible con muchas causas y porque faltan datos como sexo, edad, reticulocitos, frotis, estudio del hierro, B12, folato, función renal y clínica.
 ## 14. Reflexión profesional [ALUMNADO · RELLENABLE · DESPUÉS]
 Responde individualmente a partir del caso que elegiste.
 
