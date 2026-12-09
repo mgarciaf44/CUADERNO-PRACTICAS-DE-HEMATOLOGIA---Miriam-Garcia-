@@ -198,20 +198,21 @@ Añade entre 5 y 8 fotografías propias de la práctica, siempre que su captura 
 - **Texto alternativo:** Centrífuga Nahita modelo 2645 y material utilizado durante la práctica.
 - **Pie de foto:** Comprobación del equipo y del tubo de extracción antes de realizar la centrifugación.
 - **Imagen del alumnado:** Añadir fotografía propia autorizada.
-
+  [Comprobación_del_tubo_y_la_centrífuga](../assets/P02/P02_02_Comprobación_del_tubo_y_la_centrífuga.jpg)
 ### Imagen 3 — Carga equilibrada y centrifugación
 
 - **Archivo previsto:** `../assets/P02/P02_03_carga_centrifuga.jpg`
 - **Texto alternativo:** Distribución de los tubos en el rotor de la centrífuga.
 - **Pie de foto:** Preparación de la centrífuga y disposición equilibrada del material antes de iniciar el proceso.
 - **Imagen del alumnado:** Añadir fotografía propia autorizada.
-
+  [Carga_equilibrada_y_centrifugación](../assets/P02/P02_03_Carga_equilibrada_y_centrifugación.jpg)
 ### Imagen 4 — Fases tras la centrifugación
 
 - **Archivo previsto:** `../assets/P02/P02_04_fases_separadas.jpg`
 - **Texto alternativo:** Tubo de sangre centrifugada con las diferentes fases sanguíneas diferenciadas.
 - **Pie de foto:** Resultado de la centrifugación, donde se observa la separación del plasma, la capa leucoplaquetaria y los eritrocitos.
 - **Imagen del alumnado:** Añadir fotografía propia autorizada.
+[Fases_tras_la_centrifugación](../assets/P02/P02_04_Fases_tras_la_centrifugación.jpg)
 
 ### Imagen 5 — Trasvase docente del plasma
 
@@ -219,6 +220,7 @@ Añade entre 5 y 8 fotografías propias de la práctica, siempre que su captura 
 - **Texto alternativo:** Tubo secundario con el plasma obtenido después de la centrifugación.
 - **Pie de foto:** Trasvase del plasma a un tubo secundario, procurando evitar la transferencia de la interfaz celular.
 - **Imagen del alumnado:** Añadir fotografía propia autorizada.
+  [Trasvase_docente_del_plasma](../assets/P02/P02_04_Trasvase_docente_del_plasma.jpg)
 
 ## 11. Incidencias, errores y medidas correctoras [ALUMNADO · RELLENABLE · DURANTE]
 
