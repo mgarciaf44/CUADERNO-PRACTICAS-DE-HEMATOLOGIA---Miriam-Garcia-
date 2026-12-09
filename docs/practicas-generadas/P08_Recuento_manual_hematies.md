@@ -141,7 +141,7 @@ Registra los datos de tu actividad e indica si proceden de ejecución propia, de
 
 | Aspecto | Registro del alumnado |
 |---|---|
-| Cálculos (si procede) | Se realizó el recuento de hematíes en cinco cuadrados medianos del cuadrado central de la cámara. Cuadrado 1: 27 Cuadrado 2: 20 Cuadrado 3:  Cuadrado 4: Cuadrado 5: Total (N):  Dilución utilizada: 1:100 o 1:200. Se aplicó la fórmula correspondiente para calcular la concentración de hematíes por microlitro.
+| Cálculos (si procede) | Se realizó el recuento de hematíes en cinco cuadrados medianos del cuadrado central de la cámara. Cuadrado 1: 27 Cuadrado 2: 20 Cuadrado 3:23 Cuadrado 4: 24 Cuadrado 5:27 Total (N):  Dilución utilizada: 1:100. Se aplicó la fórmula correspondiente para calcular la concentración de hematíes por microlitro.
 | Configuración de equipos (si procede) | Se utilizó un microscopio óptico para observar la retícula de la cámara Improved Neubauer y realizar el recuento de hematíes. |
 | Características del producto o resultado final | Se realizó el recuento de los hematíes presentes en las cinco áreas establecidas del cuadrado central. La concentración final se obtuvo teniendo en cuenta el número de células contadas, la dilución utilizada y el volumen de la cámara. |
 
