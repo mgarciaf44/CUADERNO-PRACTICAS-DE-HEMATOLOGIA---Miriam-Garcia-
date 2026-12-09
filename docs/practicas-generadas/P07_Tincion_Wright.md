@@ -108,7 +108,7 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 - **Texto alternativo:** Materiales y equipos preparados para la tinción de Wright.
 - **Pie de foto:** 
 - **Imagen del alumnado:** (../assets/P07/P07_01_materiales.jpg)
-*Figura 1. Materiales y equipos previstos; indica cuáles se utilizaron realmente.*
+![Materiales y equipos utilizados en la tinción de Wright](../assets/P07/P07_01_materiales.jpg)
 ### Imagen 2 — Extensión sanguínea previa a la tinción
 - **Archivo previsto:** `../assets/P07/P07_02_extension_previa.jpg`
 - **Texto alternativo:** Extensión sanguínea seca antes de aplicar la tinción de Wright.
