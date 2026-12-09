@@ -155,8 +155,8 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 - **Archivo previsto:** `../assets/P03/P03_01_preparacion.jpg`
 - **Texto alternativo:** Documenta los materiales y la preparación inicial de la actividad asignada.
-- **Pie de foto:** [Describe lo que se observa en Preparación de extensión sanguínea, el momento, el origen/modalidad y qué conclusión limitada apoya.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** 
+- **Imagen del alumnado:** 
 ![Materiales utilizados para la preparación de la extensión sanguínea](../../assets/P03/P03_01_preparacion.jpg)
 
 *Figura 1. Materiales empleados y preparación inicial de la práctica.*
@@ -165,19 +165,21 @@ Añade entre **5 y 8 evidencias visuales** que cubran la preparación, las fases
 
 - **Archivo previsto para el alumnado:** `../assets/P03/P03_02_identificacion.jpg`
 - **Texto alternativo:** Portaobjetos del alumno rotulado con código de práctica, fecha y nombre o iniciales antes de añadir sangre.
-- **Pie de foto:** [Describe lo que se observa en Preparación de extensión sanguínea, el momento, el origen/modalidad y qué conclusión limitada apoya.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:**
+- **Imagen del alumnado:**
+![Portaobjetos identificado con los datos de la práctica](../../assets/P03/P03_02_identificacion.jpg)
 
-*Figura 2. Comprueba que el portaobjetos incluye código de práctica, fecha y nombre o iniciales del alumno.*
+*Figura 2. Portaobjetos identificado antes de realizar la extensión sanguínea.*
 
 ### Imagen 3 — Gota de sangre en el portaobjetos
 
 - **Archivo previsto para el alumnado:** `../assets/P03/P03_03_gota_porta.jpg`
 - **Texto alternativo:** Vista superior de una gota pequeña de sangre cerca de un extremo del portaobjetos, con espacio para colocar el extensor.
-- **Pie de foto:** [Describe lo que se observa en Preparación de extensión sanguínea, el momento, el origen/modalidad y qué conclusión limitada apoya.]
-- **Imagen del alumnado:** [Añade la imagen autorizada o escribe «No aplica» y explica.]
+- **Pie de foto:** 
+- **Imagen del alumnado:** 
+![Gota de sangre capilar depositada sobre el portaobjetos](../../assets/P03/P03_03_gota_porta.jpg)
 
-*Figura 3. Valora la posición y el volumen de la gota para que se distribuya por el borde extensor.*
+*Figura 3. Gota de sangre capilar propia depositada sobre el portaobjetos.*
 
 ### Imagen 4 — Colocación y angulación del extensor
 
