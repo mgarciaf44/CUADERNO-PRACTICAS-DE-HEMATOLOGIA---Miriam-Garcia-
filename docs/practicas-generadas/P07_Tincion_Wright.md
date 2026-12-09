@@ -147,8 +147,8 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 - **Archivo previsto:** `../assets/P07/P07_07_neutrofilo.jpg`
 - **Texto alternativo:** Neutrófilo observado en una extensión sanguínea teñida con Wright.
 - **Pie de foto:**
-- **Imagen del alumnado:** (../assets/P07/P07_07_neutrofilo.jpg)
-*Figura 7. Neutrófilo observado; identifica su procedencia y modalidad, sin formular diagnósticos.*
+- **Imagen del alumnado:**
+  ![Neutrófilo observado en la extensión sanguínea](../assets/P07/P07_07_neutrofilo.jpg)
 ### Imagen 8 — Eosinófilo
 - **Archivo previsto:** `../assets/P07/P07_08_eosinofilo.jpg`
 - **Texto alternativo:** Eosinófilo observado en una extensión sanguínea teñida con Wright.
