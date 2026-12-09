@@ -113,7 +113,7 @@ Completa **una sola** de las cuatro tablas. Los valores facilitados son ficticio
 |---|---|
 | Cálculos (si procede) |Cálculos en tabla caso C|
 | Configuración de equipos (si procede) |Vamos a usar la calculadora |
-| Características del producto o resultado final | [En el apartado de interpretación, resume la clasificación obtenida y sus límites] |
+| Características del producto o resultado final | Se obtiene un patrón normocítico y normocrónico, con valores disminuidos de hemoglobina y hematocrito|
 ### Caso A
 | Abreviatura del parámetro | Nombre del parámetro | Definición | Fórmula de cálculo | Valor |
 |---|---|---|---|---|
@@ -139,15 +139,14 @@ Completa **una sola** de las cuatro tablas. Los valores facilitados son ficticio
 ### Caso C
 | Abreviatura del parámetro | Nombre del parámetro | Definición | Fórmula de cálculo | Valor |
 |---|---|---|---|---|
-| RBC | Recuento total eritrocitario | número de eritrocitos presentes por unidad de volumen  |  | 3,20 × 10¹²/L |
-| Hb | Hemoglobina | Cantidad de hemoglobina por unidad de volumen |  | 96 g/L |
-| Hct | Hematocrito | Porcentaje del volumen sanguíneo ocupado por los eritrocitos |  | 29 % |
-| VCM | Volumen corpuscular medio | Volumen medio de cada eritrocito |  |  |
-| HCM | Hemoglobina corpuscular media | Cantidad de hemoglobina presente en cada eritrocito |   |
-| CHCM | Concentración de hemoglobina corpuscular media | concentración media de hemoglobina en volumen de eritrocitos |  |  |
-| DE_VCM | Desviación estándar de la distribución de volúmenes eritrocitarios | Medida de la dispersión de los volúmenes de los eritrocitos respecto a su media |  | 11,5 fL |
-| RDW-CV | Amplitud de la distribución eritrocitaria | Coeficiente de variación que expresa la variabilidad del tamaño de los eritrocitos |  |  |
-### Caso D
+| RBC | Recuento de eritrocitos | Número de glóbulos rojos presentes por litro de sangre.| Dato facilitado; no se calcula. | 3,20 × 10¹²/L |
+| Hb | Hemoglobina | Concentración de hemoglobina presente en la sangre. | Dato facilitado; no se calcula. | 96 g/L |
+| Hct | Hematocrito | Porcentaje del volumen sanguíneo ocupado por los eritrocitos. | Dato facilitado; no se calcula. | 29 % |
+| VCM | Volumen corpuscular medio | Indica el volumen medio de los eritrocitos. | (Hct × 10) / RBC | 90,6 fL |
+| HCM | Hemoglobina corpuscular media | Indica la cantidad media de hemoglobina que contiene cada eritrocito. | Hb / RBC | 30,0 pg |
+| CHCM | Concentración de hemoglobina corpuscular media | Indica la concentración media de hemoglobina en el volumen de eritrocitos.| (Hb × 100) / Hct | 331,0 g/L |
+| DE_VCM | Desviación estándar de la distribución de volúmenes eritrocitarios |Mide la dispersión de los volúmenes de los eritrocitos respecto a la media.| Dato facilitado; no se calcula. | 11,5 fL |
+| RDW-CV | Amplitud de distribución eritrocitaria | Expresa la variabilidad del tamaño de los eritrocitos en porcentaje. | (DE_VCM / VCM) × 100 |12,7 %|
 | Abreviatura del parámetro | Nombre del parámetro | Definición | Fórmula de cálculo | Valor |
 |---|---|---|---|---|
 | RBC |  |  |  | 6,30 × 10¹²/L |
