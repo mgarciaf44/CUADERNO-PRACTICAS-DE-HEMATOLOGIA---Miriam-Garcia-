@@ -142,8 +142,7 @@ Incluye las evidencias siguientes si su captura está autorizada. Indica si cada
 - **Texto alternativo:** Eritrocito observado en una extensión sanguínea teñida con Wright.
 - **Pie de foto:**
 - **Imagen del alumnado:** 
-!(../assets/P07/P07_06_eritrocito.jpg)
-*Figura 6. Eritrocito en la extensión observada; identifica el origen de la microfotografía.*
+![Eritrocito observado en la extensión sanguínea](../assets/P07/P07_06_eritrocito.jpg)
 ### Imagen 7 — Neutrófilo
 - **Archivo previsto:** `../assets/P07/P07_07_neutrofilo.jpg`
 - **Texto alternativo:** Neutrófilo observado en una extensión sanguínea teñida con Wright.
