@@ -287,7 +287,7 @@ Contar las células de forma sistemática, respetando la regla de los bordes y r
 | Agrupamiento | Recuento individual pero preparación de dilución y cámara grupal: Ariadna, Paula y Miriam |
 | Modalidad y origen de evidencia | Recuento real supervisado con sangre capilar propia |
 | Materiales, equipo o fuente usados | Materiales: bata, EPI,  |
-| Controles | [Resume los controles aplicados y sus evidencias, si procede] |
+| Controles | Comprobación de la preparación de la dilución, correcta colocación del cubreobjetos, carga de la cámara sin burbujas, distribución de los hematíes y aplicación de las reglas de recuento. |
 | Resultado | [Ir al apartado 9.1](https://github.com/mgarciaf44/CUADERNO-PRACTICAS-DE-HEMATOLOGIA---Miriam-Garcia-/blob/main/docs/practicas-generadas/P08_Recuento_manual_hematies.md#91-registro-de-observaciones-y-c%C3%A1lculos) |
 | Interpretación | [Ir al apartado 12](https://github.com/mgarciaf44/CUADERNO-PRACTICAS-DE-HEMATOLOGIA---Miriam-Garcia-/blob/main/docs/practicas-generadas/P08_Recuento_manual_hematies.md#12-interpretaci%C3%B3n-t%C3%A9cnica-alumnado--rellenable--despu%C3%A9s)
 | Incidencias y acciones | [Ir al apartado 11](https://github.com/mgarciaf44/CUADERNO-PRACTICAS-DE-HEMATOLOGIA---Miriam-Garcia-/blob/main/docs/practicas-generadas/P08_Recuento_manual_hematies.md#11-incidencias-errores-y-medidas-correctoras-alumnado--rellenable--durante)|
